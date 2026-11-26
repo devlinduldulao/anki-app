@@ -2129,5 +2129,556 @@ export const words: Question[] = [
     norwegian: 'kunne du tenke deg å',
     english: 'would you like to',
     spanish: '¿te apetecería?'
+  },
+  {
+    norwegian: 'håndtrykk',
+    english: 'handshake',
+    spanish: 'apretón de manos'
+  },
+  {
+    norwegian: 'å være engstelig for å møte noen',
+    english: 'to be nervous about meeting someone',
+    spanish: 'estar nervioso por conocer a alguien'
+  },
+  {
+    norwegian: 'blått kler deg',
+    english: 'blue looks good on you',
+    spanish: 'el azul te queda bien'
+  },
+  {
+    norwegian: 'landsmoder',
+    english: 'mother of the nation (honorific)',
+    spanish: 'madre de la nación (título honorífico)'
+  },
+  {
+    norwegian: 'familiedelen',
+    english: 'the family side of things',
+    spanish: 'la faceta familiar'
+  },
+  {
+    norwegian: 'sitronkaramell',
+    english: 'lemon caramel',
+    spanish: 'caramelo de limón'
+  },
+  {
+    norwegian: 'seigmenn',
+    english: 'chewy sweets shaped like little people',
+    spanish: 'gominolas con forma de muñeco'
+  },
+  {
+    norwegian: 'banansjokolade',
+    english: 'banana-flavoured chocolate',
+    spanish: 'chocolate con sabor a plátano'
+  },
+  {
+    norwegian: 'datalærer',
+    english: 'computing teacher',
+    spanish: 'profesor de informática'
+  },
+  {
+    norwegian: 'å havne på rektors kontor',
+    english: 'to end up in the principal\'s office',
+    spanish: 'acabar en el despacho del director'
+  },
+  {
+    norwegian: 'å være uvenner',
+    english: 'to be on bad terms',
+    spanish: 'estar peleados'
+  },
+  {
+    norwegian: 'langsmed pultene',
+    english: 'along the row of desks',
+    spanish: 'a lo largo de la fila de pupitres'
+  },
+  {
+    norwegian: 'pultlokk',
+    english: 'hinged school desk lid',
+    spanish: 'tapa abatible del pupitre'
+  },
+  {
+    norwegian: 'jukselapp',
+    english: 'crib sheet for cheating',
+    spanish: 'chuleta para copiar'
+  },
+  {
+    norwegian: 'å bli stående som en saltstøtte',
+    english: 'to freeze on the spot',
+    spanish: 'quedarse clavado en el sitio'
+  },
+  {
+    norwegian: 'okkupasjonsmakt',
+    english: 'occupying power',
+    spanish: 'potencia ocupante'
+  },
+  {
+    norwegian: 'å danse på bordene',
+    english: 'to dance on the tables',
+    spanish: 'bailar encima de las mesas'
+  },
+  {
+    norwegian: 'konferansesal',
+    english: 'conference hall',
+    spanish: 'sala de conferencias'
+  },
+  {
+    norwegian: 'en humoristisk vri',
+    english: 'a humorous twist',
+    spanish: 'un toque humorístico'
+  },
+  {
+    norwegian: 'landsmøte',
+    english: 'national convention',
+    spanish: 'congreso nacional'
+  },
+  {
+    norwegian: 'landsmøtefest',
+    english: 'national convention party',
+    spanish: 'fiesta del congreso nacional'
+  },
+  {
+    norwegian: 'kvinnfolk',
+    english: 'womenfolk (colloquial)',
+    spanish: 'las mujeres (coloquial)'
+  },
+  {
+    norwegian: 'å komme på banen',
+    english: 'to get involved, to step up',
+    spanish: 'entrar en juego, intervenir'
+  },
+  {
+    norwegian: 'jentunge',
+    english: 'little girl',
+    spanish: 'niña pequeña'
+  },
+  {
+    norwegian: 'skolekjøkken',
+    english: 'school kitchen for cookery lessons',
+    spanish: 'cocina escolar para las clases de cocina'
+  },
+  {
+    norwegian: 'sløyd',
+    english: 'woodwork (school subject)',
+    spanish: 'carpintería (asignatura escolar)'
+  },
+  {
+    norwegian: 'diktatur',
+    english: 'dictatorship',
+    spanish: 'dictadura'
+  },
+  {
+    norwegian: 'tilbakeslag',
+    english: 'setback',
+    spanish: 'revés'
+  },
+  {
+    norwegian: 'å stå opp mot noe',
+    english: 'to stand up against something',
+    spanish: 'plantarle cara a algo'
+  },
+  {
+    norwegian: 'kjeftesmelle',
+    english: 'loudmouth (insult)',
+    spanish: 'bocazas (insulto)'
+  },
+  {
+    norwegian: 'nasjonalt valg',
+    english: 'national election',
+    spanish: 'elecciones nacionales'
+  },
+  {
+    norwegian: 'nestleder',
+    english: 'deputy leader',
+    spanish: 'subdirector, segundo al mando'
+  },
+  {
+    norwegian: 'å bruke røsten sin',
+    english: 'to use one\'s voice',
+    spanish: 'alzar la voz'
+  },
+  {
+    norwegian: 'kjønnsdiskriminering',
+    english: 'gender discrimination',
+    spanish: 'discriminación por razón de género'
+  },
+  {
+    norwegian: 'baksete',
+    english: 'back seat',
+    spanish: 'asiento trasero'
+  },
+  {
+    norwegian: 'påsketur',
+    english: 'Easter trip',
+    spanish: 'viaje de Semana Santa'
+  },
+  {
+    norwegian: 'å holde noe gående',
+    english: 'to keep something going',
+    spanish: 'mantener algo en marcha'
+  },
+  {
+    norwegian: 'å slippe noen av',
+    english: 'to drop someone off',
+    spanish: 'dejar a alguien en un lugar'
+  },
+  {
+    norwegian: 'morshjertet',
+    english: 'a mother\'s heart',
+    spanish: 'el corazón de una madre'
+  },
+  {
+    norwegian: 'å være helt fra seg',
+    english: 'to be beside oneself',
+    spanish: 'estar fuera de sí'
+  },
+  {
+    norwegian: 'det ble elendighet ut av det',
+    english: 'it turned into a miserable affair',
+    spanish: 'todo acabó fatal'
+  },
+  {
+    norwegian: 'på motsatt team',
+    english: 'on the opposing team',
+    spanish: 'en el equipo contrario'
+  },
+  {
+    norwegian: 'landsfader',
+    english: 'father of the nation (honorific)',
+    spanish: 'padre de la nación (título honorífico)'
+  },
+  {
+    norwegian: 'dominant arv',
+    english: 'dominant inheritance',
+    spanish: 'herencia dominante'
+  },
+  {
+    norwegian: 'tvers igjennom',
+    english: 'right through',
+    spanish: 'de parte a parte'
+  },
+  {
+    norwegian: 'etterkommer',
+    english: 'descendant',
+    spanish: 'descendiente'
+  },
+  {
+    norwegian: 'moderat',
+    english: 'moderate',
+    spanish: 'moderado'
+  },
+  {
+    norwegian: 'nesten som om det var i går',
+    english: 'almost as if it were yesterday',
+    spanish: 'casi como si hubiera sido ayer'
+  },
+  {
+    norwegian: 'å sette på flymodus',
+    english: 'to turn on airplane mode',
+    spanish: 'activar el modo avión'
+  },
+  {
+    norwegian: 'langt på vei',
+    english: 'to a large extent',
+    spanish: 'en gran medida'
+  },
+  {
+    norwegian: 'mimikk',
+    english: 'facial expressions',
+    spanish: 'mímica facial'
+  },
+  {
+    norwegian: 'å bli fremstilt som',
+    english: 'to be portrayed as',
+    spanish: 'ser retratado como'
+  },
+  {
+    norwegian: 'aftens',
+    english: 'evening meal (old-fashioned)',
+    spanish: 'cena (anticuado)'
+  },
+  {
+    norwegian: 'lommelerke',
+    english: 'hip flask',
+    spanish: 'petaca'
+  },
+  {
+    norwegian: 'ved tolvtiden',
+    english: 'at around twelve',
+    spanish: 'hacia las doce'
+  },
+  {
+    norwegian: 'regntøy',
+    english: 'rainwear',
+    spanish: 'ropa impermeable'
+  },
+  {
+    norwegian: 'å ta opp flere i båten',
+    english: 'to take more people aboard',
+    spanish: 'recoger a más gente en la embarcación'
+  },
+  {
+    norwegian: 'noen og nitti',
+    english: 'ninety-something',
+    spanish: 'noventa y tantos'
+  },
+  {
+    norwegian: 'rallybilsjåfør',
+    english: 'rally driver',
+    spanish: 'piloto de rally'
+  },
+  {
+    norwegian: 'det kommer ikke til å bli noe av',
+    english: 'it isn\'t going to happen',
+    spanish: 'eso no va a salir adelante'
+  },
+  {
+    norwegian: 'ved veis ende',
+    english: 'at the end of the road',
+    spanish: 'al final del camino'
+  },
+  // A-laget, season 3, episode 5
+  {
+    norwegian: 'en kjempestor ære',
+    english: 'a tremendous honour',
+    spanish: 'un honor enorme'
+  },
+  {
+    norwegian: 'yndlingsperson',
+    english: 'favourite person or character',
+    spanish: 'persona o personaje favorito'
+  },
+  {
+    norwegian: 'gulltann',
+    english: 'gold tooth',
+    spanish: 'diente de oro'
+  },
+  {
+    norwegian: 'favorittserie',
+    english: 'favourite TV series',
+    spanish: 'serie favorita'
+  },
+  {
+    norwegian: 'tenåringsserie',
+    english: 'teen TV series',
+    spanish: 'serie juvenil'
+  },
+  {
+    norwegian: 'familiekjær',
+    english: 'devoted to one\'s family',
+    spanish: 'muy apegado a su familia'
+  },
+  {
+    norwegian: 'fartsbot',
+    english: 'speeding fine',
+    spanish: 'multa por exceso de velocidad'
+  },
+  {
+    norwegian: 'å bli tatt i fotoboksen',
+    english: 'to get caught by a speed camera',
+    spanish: 'que te pille un radar de velocidad'
+  },
+  {
+    norwegian: 'å skylde på kona',
+    english: 'to blame one\'s wife',
+    spanish: 'echarle la culpa a su mujer'
+  },
+  {
+    norwegian: 'å krype til korset',
+    english: 'to swallow one\'s pride and admit fault',
+    spanish: 'dar el brazo a torcer y admitir la culpa'
+  },
+  {
+    norwegian: 'å barbere bort alt',
+    english: 'to shave it all off',
+    spanish: 'afeitarlo todo'
+  },
+  {
+    norwegian: 'reptiløye',
+    english: 'reptile eye',
+    spanish: 'ojo de reptil'
+  },
+  {
+    norwegian: 'å være midtpunkt',
+    english: 'to be the centre of attention',
+    spanish: 'ser el centro de atención'
+  },
+  {
+    norwegian: 'det har kommet med åra',
+    english: 'it has come with age',
+    spanish: 'es algo que me ha pasado con los años'
+  },
+  {
+    norwegian: 'å ha premiere',
+    english: 'to have an opening night',
+    spanish: 'estrenar una obra'
+  },
+  {
+    norwegian: 'nervøsiteten tar over',
+    english: 'nerves take over',
+    spanish: 'los nervios se apoderan de uno'
+  },
+  {
+    norwegian: 'humorserie',
+    english: 'comedy series',
+    spanish: 'serie de humor'
+  },
+  {
+    norwegian: 'det går gærent med hver og en',
+    english: 'things go wrong for every one of them',
+    spanish: 'a todos y cada uno les va mal'
+  },
+  {
+    norwegian: 'seerne der hjemme',
+    english: 'the viewers at home',
+    spanish: 'quienes nos ven desde casa'
+  },
+  {
+    norwegian: 'å slå knærne mot hverandre',
+    english: 'to knock one\'s knees together',
+    spanish: 'golpearse una rodilla contra la otra'
+  },
+  {
+    norwegian: 'tankemønster',
+    english: 'thought pattern',
+    spanish: 'patrón de pensamiento'
+  },
+  {
+    norwegian: 'fysiske tics',
+    english: 'physical tics',
+    spanish: 'tics motores'
+  },
+  {
+    norwegian: 'obskøne ord',
+    english: 'obscene words',
+    spanish: 'palabras obscenas'
+  },
+  {
+    norwegian: 'å trene seg opp til å få kontroll',
+    english: 'to train oneself to gain control',
+    spanish: 'entrenarse para lograr controlar algo'
+  },
+  {
+    norwegian: 'antydning',
+    english: 'hint, slight indication',
+    spanish: 'indicio, señal leve'
+  },
+  {
+    norwegian: 'usymmetrisk',
+    english: 'asymmetrical',
+    spanish: 'asimétrico'
+  },
+  {
+    norwegian: 'sensibel for stemninger',
+    english: 'sensitive to the mood in a room',
+    spanish: 'sensible al ambiente que se respira'
+  },
+  {
+    norwegian: 'å henge seg opp i noe',
+    english: 'to get hung up on something',
+    spanish: 'obsesionarse con algo'
+  },
+  {
+    norwegian: 'rått og hemningsløst',
+    english: 'boldly and without inhibition',
+    spanish: 'con descaro y sin inhibiciones'
+  },
+  {
+    norwegian: 'det derre',
+    english: 'that thing there (colloquial)',
+    spanish: 'eso de ahí (coloquial)'
+  },
+  {
+    norwegian: 'å bli sett på som rar',
+    english: 'to be seen as weird',
+    spanish: 'que te vean como alguien raro'
+  },
+  {
+    norwegian: 'å sende lapp til noen',
+    english: 'to pass someone a note',
+    spanish: 'pasarle una nota a alguien'
+  },
+  {
+    norwegian: 'å gå ned på kne',
+    english: 'to get down on one knee',
+    spanish: 'arrodillarse para pedir matrimonio'
+  },
+  {
+    norwegian: 'nyforelsket',
+    english: 'newly in love',
+    spanish: 'recién enamorado'
+  },
+  {
+    norwegian: 'hårtransplantasjon',
+    english: 'hair transplant',
+    spanish: 'trasplante capilar'
+  },
+  {
+    norwegian: 'full manke',
+    english: 'a full head of hair',
+    spanish: 'una buena mata de pelo'
+  },
+  {
+    norwegian: 'hårstrå',
+    english: 'strand of hair',
+    spanish: 'hebra de pelo'
+  },
+  {
+    norwegian: 'primadonna',
+    english: 'prima donna',
+    spanish: 'prima donna'
+  },
+  {
+    norwegian: 'gøyal',
+    english: 'fun, amusing',
+    spanish: 'divertido, gracioso'
+  },
+  {
+    norwegian: 'skrekkfilm',
+    english: 'horror film',
+    spanish: 'película de terror'
+  },
+  {
+    norwegian: 'å spille ut en scene',
+    english: 'to act out a scene',
+    spanish: 'representar una escena'
+  },
+  {
+    norwegian: 'forlatt hus',
+    english: 'abandoned house',
+    spanish: 'casa abandonada'
+  },
+  {
+    norwegian: 'husets vokter',
+    english: 'guardian of the house',
+    spanish: 'guardián de la casa'
+  },
+  {
+    norwegian: 'forbudt område',
+    english: 'off-limits area',
+    spanish: 'zona de acceso prohibido'
+  },
+  {
+    norwegian: 'å le triumferende',
+    english: 'to laugh triumphantly',
+    spanish: 'reír triunfalmente'
+  },
+  {
+    norwegian: 'øyeblikkfanger',
+    english: 'someone who seizes the moment (literally, moment catcher)',
+    spanish: 'persona que aprovecha el momento'
+  },
+  {
+    norwegian: 'drømmefanger',
+    english: 'dreamcatcher (here, someone who waits for their dreams)',
+    spanish: 'atrapasueños (aquí, alguien que espera a que sus sueños se cumplan)'
+  },
+  {
+    norwegian: 'drømmeøyeblikk',
+    english: 'dream moment, ideal moment',
+    spanish: 'momento soñado'
+  },
+  {
+    norwegian: 'det var det hele fra meg',
+    english: 'that\'s all from me',
+    spanish: 'eso es todo por mi parte'
   }
 ];

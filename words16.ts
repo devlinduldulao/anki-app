@@ -1189,5 +1189,646 @@ export const words: Question[] = [
     norwegian: 'familie er alt',
     english: 'family is everything',
     spanish: 'la familia lo es todo'
+  },
+  {
+    norwegian: 'å lyve noen i trynet',
+    english: 'to lie to someone\'s face (slang)',
+    spanish: 'mentirle a alguien en la cara (coloquial)'
+  },
+  {
+    norwegian: 'å rokere om',
+    english: 'to reshuffle',
+    spanish: 'reorganizar, cambiar de sitio'
+  },
+  {
+    norwegian: 'konkurranseelement',
+    english: 'competitive element',
+    spanish: 'componente competitivo'
+  },
+  {
+    norwegian: 'konkurranseinstinkt',
+    english: 'competitive instinct',
+    spanish: 'instinto competitivo'
+  },
+  {
+    norwegian: 'gjørme',
+    english: 'mud',
+    spanish: 'barro'
+  },
+  {
+    norwegian: 'gjørmete',
+    english: 'muddy',
+    spanish: 'embarrado, fangoso'
+  },
+  {
+    norwegian: 'å hive seg på',
+    english: 'to jump in, to join in',
+    spanish: 'sumarse, apuntarse'
+  },
+  {
+    norwegian: 'urkraft',
+    english: 'primal force',
+    spanish: 'fuerza primigenia'
+  },
+  {
+    norwegian: 'beinlengde',
+    english: 'leg length',
+    spanish: 'longitud de las piernas'
+  },
+  {
+    norwegian: 'å klø seg i hodet',
+    english: 'to scratch one\'s head in puzzlement',
+    spanish: 'rascarse la cabeza sin saber qué hacer'
+  },
+  {
+    norwegian: 'å komme inn i en slags flyt',
+    english: 'to get into a rhythm',
+    spanish: 'coger el ritmo'
+  },
+  {
+    norwegian: 'å bli sugd fast',
+    english: 'to get stuck by suction',
+    spanish: 'quedarse atrapado por succión'
+  },
+  {
+    norwegian: 'pusteteknikk',
+    english: 'breathing technique',
+    spanish: 'técnica de respiración'
+  },
+  {
+    norwegian: 'jevn framdrift',
+    english: 'steady progress',
+    spanish: 'avance constante'
+  },
+  {
+    norwegian: 'å sinke',
+    english: 'to slow someone down',
+    spanish: 'ralentizar, retrasar a alguien'
+  },
+  {
+    norwegian: 'påle',
+    english: 'post, stake',
+    spanish: 'poste, estaca'
+  },
+  {
+    norwegian: 'bæsj',
+    english: 'poop (informal)',
+    spanish: 'caca (coloquial)'
+  },
+  {
+    norwegian: 'edderkopp',
+    english: 'spider',
+    spanish: 'araña'
+  },
+  {
+    norwegian: 'oppvarming',
+    english: 'warm-up',
+    spanish: 'calentamiento'
+  },
+  {
+    norwegian: 'skuterløype',
+    english: 'snowmobile trail',
+    spanish: 'ruta para motos de nieve'
+  },
+  {
+    norwegian: 'å småjogge',
+    english: 'to jog lightly',
+    spanish: 'trotar suavemente'
+  },
+  {
+    norwegian: 'et oppkomme av noe',
+    english: 'a wellspring of something',
+    spanish: 'una fuente inagotable de algo'
+  },
+  {
+    norwegian: 'å ha kort lunte',
+    english: 'to have a short fuse',
+    spanish: 'perder los estribos con facilidad'
+  },
+  {
+    norwegian: 'gjørme til livet',
+    english: 'waist-deep mud',
+    spanish: 'barro hasta la cintura'
+  },
+  {
+    norwegian: 'å ikke ha noe å gå på',
+    english: 'to have nothing left in reserve',
+    spanish: 'no tener fuerzas de reserva'
+  },
+  {
+    norwegian: 'strippet for luksus',
+    english: 'stripped of luxury',
+    spanish: 'sin ningún lujo'
+  },
+  {
+    norwegian: 'savanne',
+    english: 'savanna',
+    spanish: 'sabana'
+  },
+  {
+    norwegian: 'solsteik',
+    english: 'blazing sun',
+    spanish: 'sol abrasador'
+  },
+  {
+    norwegian: 'å slå opp leir',
+    english: 'to set up camp',
+    spanish: 'montar el campamento'
+  },
+  {
+    norwegian: 'dritskitten',
+    english: 'filthy (slang)',
+    spanish: 'sucísimo (coloquial)'
+  },
+  {
+    norwegian: 'å legge inn et bud',
+    english: 'to place a bid',
+    spanish: 'presentar una oferta'
+  },
+  {
+    norwegian: 'gjerrigknark',
+    english: 'miser, cheapskate',
+    spanish: 'avaro, tacaño'
+  },
+  {
+    norwegian: 'sutring',
+    english: 'whining',
+    spanish: 'lloriqueo'
+  },
+  {
+    norwegian: 'sittegruppe',
+    english: 'seating area',
+    spanish: 'zona de asientos'
+  },
+  {
+    norwegian: 'sjampis',
+    english: 'bubbly (informal)',
+    spanish: 'champán (coloquial)'
+  },
+  {
+    norwegian: 'grillet indrefilet',
+    english: 'grilled tenderloin',
+    spanish: 'solomillo a la parrilla'
+  },
+  {
+    norwegian: 'peppersaus',
+    english: 'pepper sauce',
+    spanish: 'salsa de pimienta'
+  },
+  {
+    norwegian: 'melkesjokolade',
+    english: 'milk chocolate',
+    spanish: 'chocolate con leche'
+  },
+  {
+    norwegian: 'morgenkaffe',
+    english: 'morning coffee',
+    spanish: 'café de la mañana'
+  },
+  {
+    norwegian: 'engangsopplevelse',
+    english: 'once-in-a-lifetime experience',
+    spanish: 'experiencia irrepetible'
+  },
+  {
+    norwegian: 'dobbeltseng',
+    english: 'double bed',
+    spanish: 'cama doble'
+  },
+  {
+    norwegian: 'badekar',
+    english: 'bathtub',
+    spanish: 'bañera'
+  },
+  {
+    norwegian: 'hudkrem',
+    english: 'skin cream',
+    spanish: 'crema para la piel'
+  },
+  {
+    norwegian: 'hårføner',
+    english: 'hair dryer',
+    spanish: 'secador de pelo'
+  },
+  {
+    norwegian: 'nattbading',
+    english: 'night swimming',
+    spanish: 'baño nocturno'
+  },
+  {
+    norwegian: 'kjempegira',
+    english: 'really excited (informal)',
+    spanish: 'con muchísimas ganas (coloquial)'
+  },
+  {
+    norwegian: 'å velge vekk',
+    english: 'to choose to forgo',
+    spanish: 'decidir prescindir de algo'
+  },
+  {
+    norwegian: 'langhelg',
+    english: 'long weekend',
+    spanish: 'fin de semana largo'
+  },
+  {
+    norwegian: 'å gå helt berserk',
+    english: 'to go completely wild',
+    spanish: 'desmadrarse por completo'
+  },
+  {
+    norwegian: 'å blåse penger på noe',
+    english: 'to blow money on something',
+    spanish: 'pulirse el dinero en algo'
+  },
+  {
+    norwegian: 'å gi beng',
+    english: 'to not give a damn (slang)',
+    spanish: 'importarle un bledo a alguien (coloquial)'
+  },
+  {
+    norwegian: 'selvmotsigende',
+    english: 'self-contradictory',
+    spanish: 'contradictorio consigo mismo'
+  },
+  {
+    norwegian: 'forkjøpsrett',
+    english: 'right of first refusal',
+    spanish: 'derecho de tanteo'
+  },
+  {
+    norwegian: 'å nivellere',
+    english: 'to level out, to even out',
+    spanish: 'nivelar, igualar'
+  },
+  {
+    norwegian: 'å bevilge seg noe',
+    english: 'to allow oneself something',
+    spanish: 'permitirse algo'
+  },
+  {
+    norwegian: 'parasolldrikk',
+    english: 'cocktail with a paper umbrella',
+    spanish: 'cóctel con sombrillita'
+  },
+  {
+    norwegian: 'å dra noe opp av hatten',
+    english: 'to pull something out of a hat',
+    spanish: 'sacarse algo de la manga'
+  },
+  {
+    norwegian: 'å utnytte noe til det fulleste',
+    english: 'to make the most of something',
+    spanish: 'aprovechar algo al máximo'
+  },
+  {
+    norwegian: 'å furte',
+    english: 'to sulk',
+    spanish: 'ponerse de morros'
+  },
+  {
+    norwegian: 'sekssifret',
+    english: 'six-figure',
+    spanish: 'de seis cifras'
+  },
+  {
+    norwegian: 'vindkast',
+    english: 'gust of wind',
+    spanish: 'ráfaga de viento'
+  },
+  {
+    norwegian: 'klosett',
+    english: 'toilet',
+    spanish: 'inodoro'
+  },
+  {
+    norwegian: 'svinmye',
+    english: 'a hell of a lot (slang)',
+    spanish: 'una barbaridad (coloquial)'
+  },
+  {
+    norwegian: 'budrunde',
+    english: 'bidding round',
+    spanish: 'ronda de ofertas'
+  },
+  {
+    norwegian: 'sengetøy',
+    english: 'bed linen',
+    spanish: 'ropa de cama'
+  },
+  {
+    norwegian: 'skyhøyt',
+    english: 'sky-high',
+    spanish: 'por las nubes'
+  },
+  {
+    norwegian: 'guttetur',
+    english: 'trip with the guys',
+    spanish: 'viaje con los amigos'
+  },
+  // Ville fristelser, season 2, episode 9
+  {
+    norwegian: 'å sette sitt preg på noe',
+    english: 'to leave one\'s mark on something',
+    spanish: 'dejar huella en algo'
+  },
+  {
+    norwegian: 'småirritert',
+    english: 'slightly annoyed',
+    spanish: 'un poco irritado'
+  },
+  {
+    norwegian: 'eggerøre',
+    english: 'scrambled eggs',
+    spanish: 'huevos revueltos'
+  },
+  {
+    norwegian: 'glidelås',
+    english: 'zipper',
+    spanish: 'cremallera'
+  },
+  {
+    norwegian: 'å gripe ethvert halmstrå',
+    english: 'to grasp at any straw',
+    spanish: 'agarrarse a un clavo ardiendo'
+  },
+  {
+    norwegian: 'skittentøy',
+    english: 'dirty laundry',
+    spanish: 'ropa sucia'
+  },
+  {
+    norwegian: 'å bli dratt inn i noe',
+    english: 'to get dragged into something',
+    spanish: 'verse arrastrado a algo'
+  },
+  {
+    norwegian: 'å konspirere',
+    english: 'to conspire',
+    spanish: 'conspirar'
+  },
+  {
+    norwegian: 'trassig tenåring',
+    english: 'defiant teenager',
+    spanish: 'adolescente desafiante'
+  },
+  {
+    norwegian: 'uten folkeskikk',
+    english: 'with no manners',
+    spanish: 'sin modales'
+  },
+  {
+    norwegian: 'på ulike kanter',
+    english: 'on different sides',
+    spanish: 'en bandos distintos'
+  },
+  {
+    norwegian: 'å gå inn i dialog',
+    english: 'to open a dialogue',
+    spanish: 'entablar un diálogo'
+  },
+  {
+    norwegian: 'mangrove',
+    english: 'mangrove forest',
+    spanish: 'manglar'
+  },
+  {
+    norwegian: 'tett vegetasjon',
+    english: 'dense vegetation',
+    spanish: 'vegetación densa'
+  },
+  {
+    norwegian: 'hoftehøyde',
+    english: 'hip height',
+    spanish: 'altura de la cadera'
+  },
+  {
+    norwegian: 'kjefting og smelling',
+    english: 'yelling and shouting',
+    spanish: 'gritos y broncas'
+  },
+  {
+    norwegian: 'overflatehøflighet',
+    english: 'superficial politeness',
+    spanish: 'cortesía superficial'
+  },
+  {
+    norwegian: 'å ta en dukkert',
+    english: 'to go for a dip',
+    spanish: 'darse un chapuzón'
+  },
+  {
+    norwegian: 'å holde seg på beina',
+    english: 'to stay on one\'s feet',
+    spanish: 'mantenerse en pie'
+  },
+  {
+    norwegian: 'i front',
+    english: 'up front, at the head of the group',
+    spanish: 'al frente, en cabeza'
+  },
+  {
+    norwegian: 'nyvasket',
+    english: 'freshly washed',
+    spanish: 'recién lavado'
+  },
+  {
+    norwegian: 'kroppspleie',
+    english: 'body care',
+    spanish: 'cuidado corporal'
+  },
+  {
+    norwegian: 'sitronvann',
+    english: 'lemon water',
+    spanish: 'agua con limón'
+  },
+  {
+    norwegian: 'luksusdo',
+    english: 'fancy toilet (informal)',
+    spanish: 'váter de lujo (coloquial)'
+  },
+  {
+    norwegian: 'å medfølge',
+    english: 'to be included',
+    spanish: 'venir incluido'
+  },
+  {
+    norwegian: 'sjampo',
+    english: 'shampoo',
+    spanish: 'champú'
+  },
+  {
+    norwegian: 'metallsmak',
+    english: 'metallic taste',
+    spanish: 'sabor metálico'
+  },
+  {
+    norwegian: 'å hylgrine',
+    english: 'to bawl',
+    spanish: 'llorar a gritos'
+  },
+  {
+    norwegian: 'drittkjipt',
+    english: 'really lousy (slang)',
+    spanish: 'una auténtica putada (coloquial)'
+  },
+  {
+    norwegian: 'å drikke opp',
+    english: 'to drink up',
+    spanish: 'beberse todo'
+  },
+  {
+    norwegian: 'kveldsro',
+    english: 'evening calm',
+    spanish: 'calma del anochecer'
+  },
+  {
+    norwegian: 'å komme seg opp på hesten igjen',
+    english: 'to get back in the saddle',
+    spanish: 'volver a la carga'
+  },
+  {
+    norwegian: 'å sette penger tilbake',
+    english: 'to put the money back',
+    spanish: 'devolver el dinero'
+  },
+  {
+    norwegian: 'sparsom',
+    english: 'frugal, sparing',
+    spanish: 'ahorrador, moderado'
+  },
+  {
+    norwegian: 'sidemann',
+    english: 'person next to you',
+    spanish: 'persona que tienes al lado'
+  },
+  {
+    norwegian: 'klinkende klart',
+    english: 'crystal clear',
+    spanish: 'clarísimo'
+  },
+  {
+    norwegian: 'å bumpe noen opp',
+    english: 'to move someone up the list (slang)',
+    spanish: 'subir a alguien en la lista (coloquial)'
+  },
+  {
+    norwegian: 'uttak',
+    english: 'withdrawal',
+    spanish: 'retirada de dinero'
+  },
+  {
+    norwegian: 'innskudd',
+    english: 'deposit',
+    spanish: 'depósito'
+  },
+  {
+    norwegian: 'bomtrykk',
+    english: 'accidental button press',
+    spanish: 'pulsación accidental'
+  },
+  {
+    norwegian: 'ukelønn',
+    english: 'weekly pay, weekly allowance',
+    spanish: 'paga semanal'
+  },
+  {
+    norwegian: 'å sabotere for hverandre',
+    english: 'to sabotage each other\'s efforts',
+    spanish: 'sabotearse mutuamente'
+  },
+  {
+    norwegian: 'ingen dekning på konto',
+    english: 'insufficient funds in the account',
+    spanish: 'saldo insuficiente en la cuenta'
+  },
+  {
+    norwegian: 'hetsing',
+    english: 'verbal abuse, harassment',
+    spanish: 'acoso verbal'
+  },
+  {
+    norwegian: 'å komme borti',
+    english: 'to touch or hit by accident',
+    spanish: 'tocar o pulsar sin querer'
+  },
+  {
+    norwegian: 'drita lei',
+    english: 'sick to death (slang)',
+    spanish: 'hasta las narices (coloquial)'
+  },
+  {
+    norwegian: 'å inngå en avtale',
+    english: 'to reach an agreement',
+    spanish: 'llegar a un acuerdo'
+  },
+  {
+    norwegian: 'løpekonkurranse',
+    english: 'running race',
+    spanish: 'carrera a pie'
+  },
+  {
+    norwegian: 'moralen er på bånn',
+    english: 'morale is at rock bottom',
+    spanish: 'la moral está por los suelos'
+  },
+  {
+    norwegian: 'andebryst',
+    english: 'duck breast',
+    spanish: 'pechuga de pato'
+  },
+  {
+    norwegian: 'å stå løpet ut',
+    english: 'to see it through to the end',
+    spanish: 'aguantar hasta el final'
+  },
+  {
+    norwegian: 'å ryke på en utgift',
+    english: 'to get hit with an expense',
+    spanish: 'tener que hacer frente a un gasto imprevisto'
+  },
+  {
+    norwegian: 'å komme hjem med en slant',
+    english: 'to come home with a bit of cash',
+    spanish: 'volver a casa con algo de dinero'
+  },
+  {
+    norwegian: 'skitt au',
+    english: 'oh, what the heck (informal)',
+    spanish: 'qué más da (coloquial)'
+  },
+  {
+    norwegian: 'drittstemning',
+    english: 'awful atmosphere (slang)',
+    spanish: 'ambiente de mierda (coloquial)'
+  },
+  {
+    norwegian: 'å demme opp for noe',
+    english: 'to stem, to contain something',
+    spanish: 'contener, frenar algo'
+  },
+  {
+    norwegian: 'felles målsetting',
+    english: 'shared objective',
+    spanish: 'objetivo común'
+  },
+  {
+    norwegian: 'fordelingsoppgave',
+    english: 'task of dividing something up',
+    spanish: 'tarea de reparto'
+  },
+  {
+    norwegian: 'å ha mer å spille på',
+    english: 'to have more to work with',
+    spanish: 'tener más recursos a mano'
+  },
+  {
+    norwegian: 'å komme frem i lyset',
+    english: 'to come to light',
+    spanish: 'salir a la luz'
+  },
+  {
+    norwegian: 'moralens vokter',
+    english: 'guardian of morality',
+    spanish: 'guardián de la moral'
   }
 ];
