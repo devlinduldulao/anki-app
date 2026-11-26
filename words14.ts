@@ -16319,5 +16319,672 @@ export const words: Question[] = [
     norwegian: 'noen som melder seg',
     english: 'any volunteers',
     spanish: '¿algún voluntario?'
+  },
+  {
+    norwegian: 'estetisk medisin',
+    english: 'aesthetic medicine',
+    spanish: 'medicina estética'
+  },
+  {
+    norwegian: 'lett tilgjengelig',
+    english: 'readily available',
+    spanish: 'fácil de conseguir'
+  },
+  {
+    norwegian: 'stor inntjening',
+    english: 'high earnings',
+    spanish: 'ingresos elevados'
+  },
+  {
+    norwegian: 'skyggeside',
+    english: 'downside, dark side',
+    spanish: 'lado oscuro, aspecto negativo'
+  },
+  {
+    norwegian: 'skjønnhetsbransjen',
+    english: 'beauty industry',
+    spanish: 'sector de la belleza'
+  },
+  {
+    norwegian: 'helsepersonell',
+    english: 'healthcare personnel',
+    spanish: 'personal sanitario'
+  },
+  {
+    norwegian: 'russisk rulett',
+    english: 'Russian roulette',
+    spanish: 'ruleta rusa'
+  },
+  {
+    norwegian: 'profilert',
+    english: 'well-known, high-profile',
+    spanish: 'conocido, destacado'
+  },
+  {
+    norwegian: 'skjønnhetslege',
+    english: 'aesthetic doctor',
+    spanish: 'médico estético'
+  },
+  {
+    norwegian: 'kursholder',
+    english: 'course instructor',
+    spanish: 'formador'
+  },
+  {
+    norwegian: 'varemottak',
+    english: 'goods receiving area',
+    spanish: 'zona de recepción de mercancías'
+  },
+  {
+    norwegian: 'en kjede med skjønnhetsklinikker',
+    english: 'a chain of cosmetic clinics',
+    spanish: 'una cadena de clínicas estéticas'
+  },
+  {
+    norwegian: 'å bli feilbehandlet',
+    english: 'to receive improper medical treatment',
+    spanish: 'recibir un tratamiento médico inadecuado'
+  },
+  {
+    norwegian: 'useriøs klinikk',
+    english: 'disreputable clinic',
+    spanish: 'clínica poco fiable'
+  },
+  {
+    norwegian: 'anatomi',
+    english: 'anatomy',
+    spanish: 'anatomía'
+  },
+  {
+    norwegian: 'privatperson',
+    english: 'private individual',
+    spanish: 'particular'
+  },
+  {
+    norwegian: 'uregulert',
+    english: 'unregulated',
+    spanish: 'sin regulación'
+  },
+  {
+    norwegian: 'cowboykultur',
+    english: 'culture where people act recklessly and ignore the rules',
+    spanish: 'cultura de actuar a lo loco y sin respetar las normas'
+  },
+  {
+    norwegian: 'villvest',
+    english: 'Wild West, a lawless situation',
+    spanish: 'lejano Oeste, situación sin ley'
+  },
+  {
+    norwegian: 'å søke om godkjenning fra kommunen',
+    english: 'to apply for municipal approval',
+    spanish: 'solicitar la autorización municipal'
+  },
+  {
+    norwegian: 'bak fasaden',
+    english: 'behind the facade',
+    spanish: 'detrás de la fachada'
+  },
+  {
+    norwegian: 'legemiddel',
+    english: 'medicinal product',
+    spanish: 'medicamento'
+  },
+  {
+    norwegian: 'reseptbelagte legemidler',
+    english: 'prescription medicines',
+    spanish: 'medicamentos con receta'
+  },
+  {
+    norwegian: 'å hente noe på apoteket',
+    english: 'to pick something up at the pharmacy',
+    spanish: 'recoger algo en la farmacia'
+  },
+  {
+    norwegian: 'funn i tollen',
+    english: 'items discovered by customs officers',
+    spanish: 'hallazgos de los agentes de aduanas'
+  },
+  {
+    norwegian: 'forurenset med bakterier',
+    english: 'contaminated with bacteria',
+    spanish: 'contaminado con bacterias'
+  },
+  {
+    norwegian: 'skrekkbilder',
+    english: 'horrifying images',
+    spanish: 'imágenes escalofriantes'
+  },
+  {
+    norwegian: 'mislykket skjønnhetsbehandling',
+    english: 'botched cosmetic treatment',
+    spanish: 'tratamiento estético fallido'
+  },
+  {
+    norwegian: 'å ha kvalifikasjonene som kreves',
+    english: 'to have the required qualifications',
+    spanish: 'tener la cualificación exigida'
+  },
+  {
+    norwegian: 'komplikasjoner og bivirkninger',
+    english: 'complications and side effects',
+    spanish: 'complicaciones y efectos secundarios'
+  },
+  {
+    norwegian: 'mørketall',
+    english: 'unreported cases that do not appear in official figures',
+    spanish: 'casos no registrados en las cifras oficiales'
+  },
+  {
+    norwegian: 'registrert som helsepersonell',
+    english: 'registered as a healthcare professional',
+    spanish: 'registrado como profesional sanitario'
+  },
+  {
+    norwegian: 'skjult kamera',
+    english: 'hidden camera',
+    spanish: 'cámara oculta'
+  },
+  {
+    norwegian: 'norsk autorisasjon',
+    english: 'Norwegian professional licence',
+    spanish: 'autorización noruega para ejercer'
+  },
+  {
+    norwegian: 'rynkebehandling',
+    english: 'wrinkle treatment',
+    spanish: 'tratamiento antiarrugas'
+  },
+  {
+    norwegian: 'utleieren av lokalet',
+    english: 'the landlord of the premises',
+    spanish: 'el arrendador del local'
+  },
+  {
+    norwegian: 'smånervøs',
+    english: 'a little nervous',
+    spanish: 'algo nervioso'
+  },
+  {
+    norwegian: 'et marked har vokst frem',
+    english: 'a market has emerged',
+    spanish: 'ha surgido un mercado'
+  },
+  {
+    norwegian: 'å ta imot meldinger og følge opp',
+    english: 'to receive reports and follow up',
+    spanish: 'recibir avisos y hacer un seguimiento'
+  },
+  {
+    norwegian: 'full utrykning',
+    english: 'a full emergency response',
+    spanish: 'un despliegue completo de los servicios de emergencia'
+  },
+  {
+    norwegian: 'overtredelse',
+    english: 'violation, infringement',
+    spanish: 'infracción'
+  },
+  // Brennpunkt: Operasjon duckface, episode 2
+  {
+    norwegian: 'å sette noen på sporet av noe',
+    english: 'to put someone on the trail of something',
+    spanish: 'poner a alguien sobre la pista de algo'
+  },
+  {
+    norwegian: 'videresalg',
+    english: 'resale',
+    spanish: 'reventa'
+  },
+  {
+    norwegian: 'å se alvorlig på noe',
+    english: 'to take something seriously',
+    spanish: 'tomarse algo en serio'
+  },
+  {
+    norwegian: 'et parti med et legemiddel',
+    english: 'a batch of medicine',
+    spanish: 'un lote de un medicamento'
+  },
+  {
+    norwegian: 'å importere uten tillatelse',
+    english: 'to import without authorisation',
+    spanish: 'importar sin autorización'
+  },
+  {
+    norwegian: 'overtredelsesgebyr',
+    english: 'administrative penalty fine',
+    spanish: 'multa administrativa'
+  },
+  {
+    norwegian: 'å vedta et forelegg',
+    english: 'to formally accept a penalty notice',
+    spanish: 'aceptar formalmente una notificación de sanción'
+  },
+  {
+    norwegian: 'pasientsikkerhet',
+    english: 'patient safety',
+    spanish: 'seguridad del paciente'
+  },
+  {
+    norwegian: 'timepris',
+    english: 'hourly rate',
+    spanish: 'tarifa por hora'
+  },
+  {
+    norwegian: 'sertifiseringskurs',
+    english: 'certification course',
+    spanish: 'curso de certificación'
+  },
+  {
+    norwegian: 'skjønnhetsbehandler',
+    english: 'cosmetic treatment practitioner',
+    spanish: 'profesional de tratamientos estéticos'
+  },
+  {
+    norwegian: 'videreutdanning',
+    english: 'continuing professional education',
+    spanish: 'formación continua'
+  },
+  {
+    norwegian: 'fotterapeut',
+    english: 'foot care practitioner',
+    spanish: 'especialista en el cuidado de los pies'
+  },
+  {
+    norwegian: 'å henge ut noen',
+    english: 'to single someone out for public criticism',
+    spanish: 'señalar a alguien públicamente para criticarlo'
+  },
+  {
+    norwegian: 'den store bommerten',
+    english: 'the big blunder',
+    spanish: 'la gran metedura de pata'
+  },
+  {
+    norwegian: 'kompendium',
+    english: 'course reader, collection of study materials',
+    spanish: 'compendio de materiales de estudio'
+  },
+  {
+    norwegian: 'tinning',
+    english: 'temple (side of the head)',
+    spanish: 'sien'
+  },
+  {
+    norwegian: 'å legge en god grunnstein',
+    english: 'to lay a solid foundation',
+    spanish: 'sentar una buena base'
+  },
+  {
+    norwegian: 'attåtnæring',
+    english: 'sideline, secondary source of income',
+    spanish: 'actividad complementaria, fuente secundaria de ingresos'
+  },
+  {
+    norwegian: 'på lik linje med',
+    english: 'on an equal footing with, just like',
+    spanish: 'en pie de igualdad con, al igual que'
+  },
+  {
+    norwegian: 'standardisert løp',
+    english: 'standardised training pathway',
+    spanish: 'itinerario formativo estandarizado'
+  },
+  {
+    norwegian: 'reisedag',
+    english: 'travel day',
+    spanish: 'día de viaje'
+  },
+  {
+    norwegian: 'den hellige gralen',
+    english: 'the Holy Grail',
+    spanish: 'el Santo Grial'
+  },
+  {
+    norwegian: 'plastikkirurg',
+    english: 'plastic surgeon',
+    spanish: 'cirujano plástico'
+  },
+  {
+    norwegian: 'å få avklart noe',
+    english: 'to get something clarified',
+    spanish: 'conseguir aclarar algo'
+  },
+  {
+    norwegian: 'å suge til seg kunnskap',
+    english: 'to soak up knowledge',
+    spanish: 'absorber conocimientos'
+  },
+  {
+    norwegian: 'å stå ansvarlig for noe',
+    english: 'to be responsible for something',
+    spanish: 'ser responsable de algo'
+  },
+  {
+    norwegian: 'å kreve legetilsyn',
+    english: 'to require medical supervision',
+    spanish: 'requerir supervisión médica'
+  },
+  {
+    norwegian: 'helsemyndighetene',
+    english: 'the health authorities',
+    spanish: 'las autoridades sanitarias'
+  },
+  {
+    norwegian: 'vakttelefon',
+    english: 'on-call phone',
+    spanish: 'teléfono de guardia'
+  },
+  {
+    norwegian: 'allmennlege',
+    english: 'general practitioner',
+    spanish: 'médico general'
+  },
+  {
+    norwegian: 'universitetssykehus',
+    english: 'university hospital',
+    spanish: 'hospital universitario'
+  },
+  {
+    norwegian: 'fulle pasientlister',
+    english: 'patient lists that are already full',
+    spanish: 'cupos de pacientes ya completos'
+  },
+  {
+    norwegian: 'å se sitt snitt til noe',
+    english: 'to spot an opening to do something',
+    spanish: 'ver la oportunidad de hacer algo'
+  },
+  {
+    norwegian: 'lettjente penger',
+    english: 'easy money',
+    spanish: 'dinero fácil'
+  },
+  {
+    norwegian: 'som generell regel',
+    english: 'as a general rule',
+    spanish: 'por regla general'
+  },
+  {
+    norwegian: 'å sette telefonen på vibrering',
+    english: 'to put the phone on vibrate',
+    spanish: 'poner el teléfono en modo vibración'
+  },
+  {
+    norwegian: 'spesialkompetanse',
+    english: 'specialist expertise',
+    spanish: 'conocimientos especializados'
+  },
+  {
+    norwegian: 'et øvre tak',
+    english: 'an upper limit',
+    spanish: 'un límite máximo'
+  },
+  {
+    norwegian: 'å ta på seg ansvaret',
+    english: 'to take on the responsibility',
+    spanish: 'asumir la responsabilidad'
+  },
+  {
+    norwegian: 'å statuere et eksempel',
+    english: 'to make an example of someone',
+    spanish: 'dar un escarmiento para que sirva de ejemplo'
+  },
+  {
+    norwegian: 'tilsynssak',
+    english: 'regulatory investigation',
+    spanish: 'expediente de supervisión'
+  },
+  {
+    norwegian: 'uforsvarlig',
+    english: 'unsafe or below professionally acceptable standards',
+    spanish: 'inseguro o por debajo de las normas profesionales aceptables'
+  },
+  // Brennpunkt: Operasjon duckface, episode 3
+  {
+    norwegian: 'å framstå som om',
+    english: 'to come across as though',
+    spanish: 'dar la impresión de que'
+  },
+  {
+    norwegian: 'å bringe bransjen videre',
+    english: 'to help the industry move forward',
+    spanish: 'impulsar el sector'
+  },
+  {
+    norwegian: 'læremester',
+    english: 'mentor, teacher',
+    spanish: 'mentor, maestro'
+  },
+  {
+    norwegian: 'manglende smittevern',
+    english: 'inadequate infection control',
+    spanish: 'medidas insuficientes de control de infecciones'
+  },
+  {
+    norwegian: 'å få alt refundert',
+    english: 'to get a full refund',
+    spanish: 'recibir un reembolso íntegro'
+  },
+  {
+    norwegian: 'forliksrådet',
+    english: 'the conciliation board',
+    spanish: 'el consejo de conciliación'
+  },
+  {
+    norwegian: 'pauserom',
+    english: 'break room',
+    spanish: 'sala de descanso'
+  },
+  {
+    norwegian: 'lærerik',
+    english: 'instructive, educational',
+    spanish: 'instructivo, enriquecedor'
+  },
+  {
+    norwegian: 'samtykkekompetent',
+    english: 'capable of giving consent',
+    spanish: 'con capacidad para dar su consentimiento'
+  },
+  {
+    norwegian: 'kursdeltaker',
+    english: 'course participant',
+    spanish: 'participante del curso'
+  },
+  {
+    norwegian: 'hvordan noen bærer seg',
+    english: 'the way someone carries themselves',
+    spanish: 'la forma en que alguien se desenvuelve'
+  },
+  {
+    norwegian: 'talelatens',
+    english: 'delay before speaking',
+    spanish: 'latencia del habla'
+  },
+  {
+    norwegian: 'å trekke seg unna benken',
+    english: 'to step back from the examination table',
+    spanish: 'apartarse de la camilla'
+  },
+  {
+    norwegian: 'å ha plikt til å melde fra',
+    english: 'to have a duty to report',
+    spanish: 'tener la obligación de informar'
+  },
+  {
+    norwegian: 'å sette pasientsikkerheten i fare',
+    english: 'to put patient safety at risk',
+    spanish: 'poner en riesgo la seguridad del paciente'
+  },
+  {
+    norwegian: 'forlikstilbud',
+    english: 'settlement offer',
+    spanish: 'propuesta de acuerdo'
+  },
+  {
+    norwegian: 'å komme frem til et forlik',
+    english: 'to reach a settlement',
+    spanish: 'llegar a un acuerdo'
+  },
+  {
+    norwegian: 'saken ble innstilt',
+    english: 'the proceedings were discontinued',
+    spanish: 'se dio por terminado el procedimiento'
+  },
+  {
+    norwegian: 'reddende engel',
+    english: 'a lifesaver, someone who comes to the rescue',
+    spanish: 'ángel salvador, persona que acude al rescate'
+  },
+  {
+    norwegian: 'å få kursavgiften tilbake',
+    english: 'to get the course fee back',
+    spanish: 'recuperar el importe del curso'
+  },
+  {
+    norwegian: 'kursvirksomhet',
+    english: 'course provision, training business',
+    spanish: 'actividad de formación'
+  },
+  {
+    norwegian: 'grovt skattesvik',
+    english: 'aggravated tax fraud',
+    spanish: 'fraude fiscal agravado'
+  },
+  {
+    norwegian: 'uegnet',
+    english: 'unfit, unsuitable',
+    spanish: 'no apto, inadecuado'
+  },
+  {
+    norwegian: 'å begrense autorisasjonen',
+    english: 'to restrict the professional licence',
+    spanish: 'restringir la autorización para ejercer'
+  },
+  {
+    norwegian: 'mandeloperasjon',
+    english: 'tonsil surgery',
+    spanish: 'operación de amígdalas'
+  },
+  {
+    norwegian: 'urettmessig',
+    english: 'wrongfully, without entitlement',
+    spanish: 'indebidamente, sin derecho'
+  },
+  {
+    norwegian: 'lang klinisk erfaring',
+    english: 'extensive clinical experience',
+    spanish: 'amplia experiencia clínica'
+  },
+  {
+    norwegian: 'part i en pengetvist',
+    english: 'party to a financial dispute',
+    spanish: 'parte en una disputa económica'
+  },
+  {
+    norwegian: 'en uvanlig vei til legeyrket',
+    english: 'an unusual path into medicine',
+    spanish: 'una trayectoria poco habitual para llegar a ejercer la medicina'
+  },
+  {
+    norwegian: 'å komme inn i et kriminelt miljø',
+    english: 'to get involved with a criminal crowd',
+    spanish: 'involucrarse en un entorno delictivo'
+  },
+  {
+    norwegian: 'steinhardt miljø',
+    english: 'a very tough environment',
+    spanish: 'un entorno muy duro'
+  },
+  {
+    norwegian: 'å bli pågrepet',
+    english: 'to be apprehended',
+    spanish: 'ser detenido'
+  },
+  {
+    norwegian: 'opprulling',
+    english: 'uncovering of a wider case',
+    spanish: 'descubrimiento de un caso más amplio'
+  },
+  {
+    norwegian: 'å komme seg ut i live',
+    english: 'to get out alive',
+    spanish: 'salir con vida'
+  },
+  {
+    norwegian: 'skatteunndragelse',
+    english: 'tax evasion',
+    spanish: 'evasión fiscal'
+  },
+  {
+    norwegian: 'hva signaliserer det',
+    english: 'what message does that send',
+    spanish: 'qué mensaje transmite eso'
+  },
+  {
+    norwegian: 'knyttet til en enkeltsak',
+    english: 'tied to a specific case',
+    spanish: 'vinculado a un caso concreto'
+  },
+  {
+    norwegian: 'å saksbehandle',
+    english: 'to process or review a case',
+    spanish: 'tramitar un expediente'
+  },
+  {
+    norwegian: 'å la seg lure',
+    english: 'to be taken in, to be fooled',
+    spanish: 'dejarse engañar'
+  },
+  {
+    norwegian: 'klare overtramp',
+    english: 'clear violations',
+    spanish: 'abusos evidentes'
+  },
+  {
+    norwegian: 'det er mye som taler for det',
+    english: 'there is a lot to be said for it',
+    spanish: 'hay muchos argumentos a favor'
+  },
+  {
+    norwegian: 'å styrke innsatsen',
+    english: 'to step up efforts',
+    spanish: 'intensificar los esfuerzos'
+  },
+  {
+    norwegian: 'å forhåndsgodkjenne',
+    english: 'to grant prior approval',
+    spanish: 'aprobar con carácter previo'
+  },
+  {
+    norwegian: 'å lisensiere virksomhet',
+    english: 'to license a business activity',
+    spanish: 'otorgar una licencia para ejercer una actividad'
+  },
+  {
+    norwegian: 'å poppe opp',
+    english: 'to spring up, to pop up',
+    spanish: 'aparecer de repente'
+  },
+  {
+    norwegian: 'et oppriktig ønske',
+    english: 'a sincere wish',
+    spanish: 'un deseo sincero'
+  },
+  {
+    norwegian: 'avsluttende bemerkning',
+    english: 'closing remark',
+    spanish: 'observación final'
+  },
+  {
+    norwegian: 'fengselsopphold',
+    english: 'time spent in prison',
+    spanish: 'estancia en prisión'
+  },
+  {
+    norwegian: 'å få siste stikk',
+    english: 'to come out on top in the end',
+    spanish: 'acabar imponiéndose'
   }
 ];
