@@ -2435,7 +2435,6 @@ export const words: Question[] = [
     english: 'at the end of the road',
     spanish: 'al final del camino'
   },
-  // A-laget, season 3, episode 5
   {
     norwegian: 'en kjempestor ære',
     english: 'a tremendous honour',
@@ -2680,5 +2679,2080 @@ export const words: Question[] = [
     norwegian: 'det var det hele fra meg',
     english: 'that\'s all from me',
     spanish: 'eso es todo por mi parte'
+  },
+  {
+    norwegian: 'å gå tom',
+    english: 'to run out (of something)',
+    spanish: 'quedarse sin algo'
+  },
+  {
+    norwegian: 'jeg hadde gått tom',
+    english: 'I had run out',
+    spanish: 'se me había acabado'
+  },
+  {
+    norwegian: 'jeg ba om',
+    english: 'I asked for',
+    spanish: 'pedí'
+  },
+  {
+    norwegian: 'de visste ikke hva det var',
+    english: 'they did not know what it was',
+    spanish: 'no sabían qué era'
+  },
+  {
+    norwegian: 'det er så langt opp',
+    english: 'it is so far up',
+    spanish: 'está muy arriba'
+  },
+  {
+    norwegian: 'andpusten',
+    english: 'out of breath',
+    spanish: 'sin aliento'
+  },
+  {
+    norwegian: 'begynner å bli andpusten',
+    english: 'starting to get out of breath',
+    spanish: 'me estoy quedando sin aliento'
+  },
+  {
+    norwegian: 'hvor vil dere at jeg skal sitte',
+    english: 'where do you want me to sit',
+    spanish: '¿dónde quieren que me siente?'
+  },
+  {
+    norwegian: 'koselig å treffe dere',
+    english: 'nice to meet you all',
+    spanish: 'un gusto conocerlos'
+  },
+  {
+    norwegian: 'jeg er fæl til å snakke fort',
+    english: 'I have a terrible habit of talking fast',
+    spanish: 'tengo la mala costumbre de hablar rápido'
+  },
+  {
+    norwegian: 'fæl til å',
+    english: 'terrible for (doing something)',
+    spanish: 'muy propenso a'
+  },
+  {
+    norwegian: 'sakte',
+    english: 'slowly',
+    spanish: 'despacio'
+  },
+  {
+    norwegian: 'dere må huske på det',
+    english: 'you must remember that',
+    spanish: 'deben recordarlo'
+  },
+  {
+    norwegian: 'hvor mange bøker har du skrevet',
+    english: 'how many books have you written',
+    spanish: '¿cuántos libros has escrito?'
+  },
+  {
+    norwegian: 'jeg har ikke telt dem',
+    english: 'I have not counted them',
+    spanish: 'no los he contado'
+  },
+  {
+    norwegian: 'kjenner du noen fra',
+    english: 'do you know anyone from',
+    spanish: '¿conoces a alguien de?'
+  },
+  {
+    norwegian: 'alle kjenner hverandre',
+    english: 'everybody knows each other',
+    spanish: 'todos se conocen'
+  },
+  {
+    norwegian: 'jeg har veldig stor fantasi',
+    english: 'I have a very big imagination',
+    spanish: 'tengo muchísima imaginación'
+  },
+  {
+    norwegian: 'jeg lager historier',
+    english: 'I make up stories',
+    spanish: 'invento historias'
+  },
+  {
+    norwegian: 'da er du kommet lenger enn meg',
+    english: 'then you have got further than me',
+    spanish: 'entonces has llegado más lejos que yo'
+  },
+  {
+    norwegian: 'jeg bruker ikke noe KI',
+    english: 'I do not use any AI',
+    spanish: 'no uso nada de IA'
+  },
+  {
+    norwegian: 'jeg kan prate trøndersk',
+    english: 'I can speak the Trøndelag dialect',
+    spanish: 'sé hablar el dialecto de Trøndelag'
+  },
+  {
+    norwegian: 'da skal vi starte',
+    english: 'then let us begin',
+    spanish: 'entonces empecemos'
+  },
+  {
+    norwegian: 'en av Norges største forfattere',
+    english: 'one of Norway\'s greatest authors',
+    spanish: 'una de las más grandes escritoras de Noruega'
+  },
+  {
+    norwegian: 'vi har gledet oss',
+    english: 'we have been looking forward to it',
+    spanish: 'teníamos muchas ganas'
+  },
+  {
+    norwegian: 'alt mellom himmel og jord',
+    english: 'everything under the sun',
+    spanish: 'todo lo divino y lo humano'
+  },
+  {
+    norwegian: 'før vi kjører på',
+    english: 'before we get going',
+    spanish: 'antes de arrancar'
+  },
+  {
+    norwegian: 'fortelle litt om deg selv',
+    english: 'tell us a little about yourself',
+    spanish: 'cuéntanos un poco sobre ti'
+  },
+  {
+    norwegian: 'jeg er ei dame',
+    english: 'I am a woman',
+    spanish: 'soy una mujer'
+  },
+  {
+    norwegian: 'som skriver bøker',
+    english: 'who writes books',
+    spanish: 'que escribe libros'
+  },
+  {
+    norwegian: 'to barnebarn',
+    english: 'two grandchildren',
+    spanish: 'dos nietos'
+  },
+  {
+    norwegian: 'jeg er noen og seksti år',
+    english: 'I am sixty-something',
+    spanish: 'tengo sesenta y tantos años'
+  },
+  {
+    norwegian: 'jeg husker ikke akkurat',
+    english: 'I do not remember exactly',
+    spanish: 'no recuerdo exactamente'
+  },
+  {
+    norwegian: '40-årsjubileum',
+    english: '40th anniversary',
+    spanish: 'cuarenta aniversario'
+  },
+  {
+    norwegian: 'jeg har konkurranseinstinkt',
+    english: 'I have a competitive streak',
+    spanish: 'tengo instinto competitivo'
+  },
+  {
+    norwegian: 'jeg hørte at',
+    english: 'I heard that',
+    spanish: 'oí que'
+  },
+  {
+    norwegian: 'å jukse',
+    english: 'to cheat',
+    spanish: 'hacer trampa'
+  },
+  {
+    norwegian: 'du juksa',
+    english: 'you cheated',
+    spanish: 'hiciste trampa'
+  },
+  {
+    norwegian: 'har du blitt tatt i å jukse',
+    english: 'have you ever been caught cheating',
+    spanish: '¿te han pillado haciendo trampa?'
+  },
+  {
+    norwegian: 'hva er sjakktrekket nå',
+    english: 'what is the chess move now',
+    spanish: '¿cuál es la jugada ahora?'
+  },
+  {
+    norwegian: 'å være ærlig',
+    english: 'to be honest',
+    spanish: 'ser honesto'
+  },
+  {
+    norwegian: 'sønnen min oppdaga det',
+    english: 'my son found out',
+    spanish: 'mi hijo lo descubrió'
+  },
+  {
+    norwegian: 'jeg skulle slå ham',
+    english: 'I wanted to beat him',
+    spanish: 'quería ganarle'
+  },
+  {
+    norwegian: 'jeg jukser i kort',
+    english: 'I cheat at cards',
+    spanish: 'hago trampa en las cartas'
+  },
+  {
+    norwegian: 'han skulle på do',
+    english: 'he was off to the toilet',
+    spanish: 'iba al baño'
+  },
+  {
+    norwegian: 'jeg gjorde om på brikkene',
+    english: 'I rearranged the pieces',
+    spanish: 'cambié las piezas de sitio'
+  },
+  {
+    norwegian: 'nå vil han ikke spille kort',
+    english: 'now he will not play cards',
+    spanish: 'ahora no quiere jugar a las cartas'
+  },
+  {
+    norwegian: 'jeg gjør ikke det lenger',
+    english: 'I do not do that anymore',
+    spanish: 'ya no lo hago'
+  },
+  {
+    norwegian: 'dårlig taper',
+    english: 'sore loser',
+    spanish: 'mal perdedor'
+  },
+  {
+    norwegian: 'jeg må vinne',
+    english: 'I have to win',
+    spanish: 'tengo que ganar'
+  },
+  {
+    norwegian: 'det er et stygt trekk',
+    english: 'that is an ugly move',
+    spanish: 'es una jugada fea'
+  },
+  {
+    norwegian: 'da hadde jeg blitt sur',
+    english: 'then I would get grumpy',
+    spanish: 'me habría puesto de mal humor'
+  },
+  {
+    norwegian: 'kveldsmat',
+    english: 'supper, evening snack',
+    spanish: 'cena ligera'
+  },
+  {
+    norwegian: 'gå på rommet',
+    english: 'go to your room',
+    spanish: 'vete a tu cuarto'
+  },
+  {
+    norwegian: 'å få kjeft',
+    english: 'to get told off',
+    spanish: 'recibir una bronca'
+  },
+  {
+    norwegian: 'urettferdig kjeft',
+    english: 'an unfair telling-off',
+    spanish: 'una bronca injusta'
+  },
+  {
+    norwegian: 'jeg klekker ut en plan',
+    english: 'I am hatching a plan',
+    spanish: 'estoy tramando un plan'
+  },
+  {
+    norwegian: 'hevn',
+    english: 'revenge',
+    spanish: 'venganza'
+  },
+  {
+    norwegian: 'å hevne seg',
+    english: 'to take revenge',
+    spanish: 'vengarse'
+  },
+  {
+    norwegian: 'for mange herrens år siden',
+    english: 'many a long year ago',
+    spanish: 'hace muchísimos años'
+  },
+  {
+    norwegian: 'en liten valp',
+    english: 'a little puppy',
+    spanish: 'un cachorrito'
+  },
+  {
+    norwegian: 'hun var så skjønn',
+    english: 'she was so lovely',
+    spanish: 'era tan preciosa'
+  },
+  {
+    norwegian: 'elska henne så høyt',
+    english: 'loved her so dearly',
+    spanish: 'la quería muchísimo'
+  },
+  {
+    norwegian: 'parkeringshuset',
+    english: 'the parking garage',
+    spanish: 'el aparcamiento'
+  },
+  {
+    norwegian: 'rundt hjørnet',
+    english: 'around the corner',
+    spanish: 'a la vuelta de la esquina'
+  },
+  {
+    norwegian: 'han sparka til henne',
+    english: 'he kicked her',
+    spanish: 'le dio una patada'
+  },
+  {
+    norwegian: 'så hun trilla bortover',
+    english: 'so she went rolling off',
+    spanish: 'y salió rodando'
+  },
+  {
+    norwegian: 'forbanna',
+    english: 'furious, pissed off',
+    spanish: 'cabreado'
+  },
+  {
+    norwegian: 'da ble jeg forbanna',
+    english: 'then I got furious',
+    spanish: 'me puse furiosa'
+  },
+  {
+    norwegian: 'hva slags bil han hadde',
+    english: 'what kind of car he had',
+    spanish: 'qué coche tenía'
+  },
+  {
+    norwegian: 'tok jeg nøkkelen min',
+    english: 'I took my key',
+    spanish: 'cogí mi llave'
+  },
+  {
+    norwegian: 'å ripe',
+    english: 'to scratch (a surface)',
+    spanish: 'rayar'
+  },
+  {
+    norwegian: 'ripa hele veien',
+    english: 'scratched it all the way along',
+    spanish: 'lo rayé de punta a punta'
+  },
+  {
+    norwegian: 'den eneste hevnen',
+    english: 'the only revenge',
+    spanish: 'la única venganza'
+  },
+  {
+    norwegian: 'saken er forelda',
+    english: 'the case is time-barred',
+    spanish: 'el caso ha prescrito'
+  },
+  {
+    norwegian: 'på 80-tallet',
+    english: 'in the eighties',
+    spanish: 'en los años ochenta'
+  },
+  {
+    norwegian: 'å feste',
+    english: 'to party',
+    spanish: 'ir de fiesta'
+  },
+  {
+    norwegian: 'drikke øl',
+    english: 'to drink beer',
+    spanish: 'beber cerveza'
+  },
+  {
+    norwegian: 'jeg ville be deg ut på date',
+    english: 'I would ask you out on a date',
+    spanish: 'te invitaría a una cita'
+  },
+  {
+    norwegian: 'å be noen ut',
+    english: 'to ask someone out',
+    spanish: 'invitar a alguien a salir'
+  },
+  {
+    norwegian: 'din type',
+    english: 'your type',
+    spanish: 'tu tipo'
+  },
+  {
+    norwegian: 'rappkjefta',
+    english: 'quick-witted, sharp-tongued',
+    spanish: 'de lengua afilada'
+  },
+  {
+    norwegian: 'besatt',
+    english: 'obsessed',
+    spanish: 'obsesionado'
+  },
+  {
+    norwegian: 'han drakk besatt mye',
+    english: 'he drank obsessively',
+    spanish: 'bebía muchísimo'
+  },
+  {
+    norwegian: 'det nytta ikke',
+    english: 'it was no use',
+    spanish: 'no servía de nada'
+  },
+  {
+    norwegian: 'selvopptatt',
+    english: 'self-absorbed',
+    spanish: 'egocéntrico'
+  },
+  {
+    norwegian: 'han var ikke opptatt av',
+    english: 'he was not interested in',
+    spanish: 'no le importaban'
+  },
+  {
+    norwegian: 'foretrekker du',
+    english: 'do you prefer',
+    spanish: '¿prefieres?'
+  },
+  {
+    norwegian: 'yngre eller eldre',
+    english: 'younger or older',
+    spanish: 'más jóvenes o mayores'
+  },
+  {
+    norwegian: 'en fyr',
+    english: 'a guy',
+    spanish: 'un tío'
+  },
+  {
+    norwegian: 'jeg ser ikke etter en fyr',
+    english: 'I am not looking for a guy',
+    spanish: 'no busco a un tío'
+  },
+  {
+    norwegian: 'søren',
+    english: 'darn it',
+    spanish: 'caramba'
+  },
+  {
+    norwegian: 'jeg får finne en annen',
+    english: 'I will have to find another',
+    spanish: 'tendré que encontrar otro'
+  },
+  {
+    norwegian: 'jeg trenger ikke flere',
+    english: 'I do not need any more',
+    spanish: 'no necesito más'
+  },
+  {
+    norwegian: 'du begynner dagen med',
+    english: 'you start the day by',
+    spanish: 'empiezas el día con'
+  },
+  {
+    norwegian: 'å lese om døden',
+    english: 'reading about death',
+    spanish: 'leer sobre la muerte'
+  },
+  {
+    norwegian: 'det er litt trist',
+    english: 'that is a bit sad',
+    spanish: 'es un poco triste'
+  },
+  {
+    norwegian: 'hver morgen',
+    english: 'every morning',
+    spanish: 'cada mañana'
+  },
+  {
+    norwegian: 'ellipsemaskin',
+    english: 'elliptical trainer',
+    spanish: 'máquina elíptica'
+  },
+  {
+    norwegian: 'en halvtime',
+    english: 'half an hour',
+    spanish: 'media hora'
+  },
+  {
+    norwegian: 'jeg står i trusa',
+    english: 'I stand there in my underwear',
+    spanish: 'estoy en ropa interior'
+  },
+  {
+    norwegian: 'å svette',
+    english: 'to sweat',
+    spanish: 'sudar'
+  },
+  {
+    norwegian: 'for å komme i gang',
+    english: 'to get going',
+    spanish: 'para ponerse en marcha'
+  },
+  {
+    norwegian: 'jeg leser avisa',
+    english: 'I read the newspaper',
+    spanish: 'leo el periódico'
+  },
+  {
+    norwegian: 'dødsannonsene',
+    english: 'the obituaries',
+    spanish: 'las esquelas'
+  },
+  {
+    norwegian: 'like gamle som meg',
+    english: 'the same age as me',
+    spanish: 'de mi misma edad'
+  },
+  {
+    norwegian: 'sovnet stille inn',
+    english: 'passed away peacefully',
+    spanish: 'falleció en paz'
+  },
+  {
+    norwegian: 'jeg må komme meg opp',
+    english: 'I have to get myself up',
+    spanish: 'tengo que levantarme'
+  },
+  {
+    norwegian: 'nær meg i alder',
+    english: 'close to me in age',
+    spanish: 'de una edad cercana a la mía'
+  },
+  {
+    norwegian: 'som en gal',
+    english: 'like a madman',
+    spanish: 'como un loco'
+  },
+  {
+    norwegian: 'da tråkker jeg på',
+    english: 'then I pedal hard',
+    spanish: 'entonces pedaleo con fuerza'
+  },
+  {
+    norwegian: 'treninga',
+    english: 'the workout',
+    spanish: 'el entrenamiento'
+  },
+  {
+    norwegian: 'jeg har nettopp stått opp',
+    english: 'I have just got up',
+    spanish: 'acabo de levantarme'
+  },
+  {
+    norwegian: 'om natta',
+    english: 'at night',
+    spanish: 'por la noche'
+  },
+  {
+    norwegian: 'det er litt av et syn',
+    english: 'it is quite a sight',
+    spanish: 'es todo un espectáculo'
+  },
+  {
+    norwegian: 'det er ingen vinduer',
+    english: 'there are no windows',
+    spanish: 'no hay ventanas'
+  },
+  {
+    norwegian: 'kroppen er fri',
+    english: 'the body is free',
+    spanish: 'el cuerpo es libre'
+  },
+  {
+    norwegian: 'vis frem',
+    english: 'show it off',
+    spanish: 'enséñalo'
+  },
+  {
+    norwegian: 'du fikk slag',
+    english: 'you had a stroke',
+    spanish: 'tuviste un derrame'
+  },
+  {
+    norwegian: 'et hjerneslag',
+    english: 'a stroke',
+    spanish: 'un derrame cerebral'
+  },
+  {
+    norwegian: 'hva var det som skjedde',
+    english: 'what was it that happened',
+    spanish: '¿qué fue lo que pasó?'
+  },
+  {
+    norwegian: 'jeg hadde jobbet veldig mye',
+    english: 'I had been working a lot',
+    spanish: 'había trabajado muchísimo'
+  },
+  {
+    norwegian: 'jeg var ferdig med boka',
+    english: 'I had finished the book',
+    spanish: 'había terminado el libro'
+  },
+  {
+    norwegian: 'skulle ha ferie',
+    english: 'was going to take a holiday',
+    spanish: 'iba a tomar vacaciones'
+  },
+  {
+    norwegian: 'det henger sammen med',
+    english: 'it is connected with',
+    spanish: 'está relacionado con'
+  },
+  {
+    norwegian: 'da røyka jeg',
+    english: 'back then I smoked',
+    spanish: 'en aquel entonces fumaba'
+  },
+  {
+    norwegian: 'av og til',
+    english: 'now and then',
+    spanish: 'de vez en cuando'
+  },
+  {
+    norwegian: 'det var rart å våkne opp',
+    english: 'it was strange to wake up',
+    spanish: 'fue raro despertarse'
+  },
+  {
+    norwegian: 'ikke vite hvem du var',
+    english: 'not knowing who you were',
+    spanish: 'no saber quién eras'
+  },
+  {
+    norwegian: 'jeg forstod ingenting',
+    english: 'I understood nothing',
+    spanish: 'no entendía nada'
+  },
+  {
+    norwegian: 'etter hvert',
+    english: 'gradually, eventually',
+    spanish: 'poco a poco'
+  },
+  {
+    norwegian: 'husket ikke etternavnet',
+    english: 'did not remember the surname',
+    spanish: 'no recordaba el apellido'
+  },
+  {
+    norwegian: 'hente noen papirer',
+    english: 'to fetch some papers',
+    spanish: 'recoger unos papeles'
+  },
+  {
+    norwegian: 'hyllene mine',
+    english: 'my shelves',
+    spanish: 'mis estanterías'
+  },
+  {
+    norwegian: 'minna meg om noe',
+    english: 'reminded me of something',
+    spanish: 'me recordó algo'
+  },
+  {
+    norwegian: 'på alle ryggene',
+    english: 'on all the spines',
+    spanish: 'en todos los lomos'
+  },
+  {
+    norwegian: 'det gikk seks uker',
+    english: 'six weeks went by',
+    spanish: 'pasaron seis semanas'
+  },
+  {
+    norwegian: 'jeg kom på',
+    english: 'it came back to me',
+    spanish: 'me acordé'
+  },
+  {
+    norwegian: 'hver enkelt bok',
+    english: 'each single book',
+    spanish: 'cada libro individual'
+  },
+  {
+    norwegian: 'å føle seg som en fremmed',
+    english: 'to feel like a stranger',
+    spanish: 'sentirse un extraño'
+  },
+  {
+    norwegian: 'i sitt eget liv',
+    english: 'in one\'s own life',
+    spanish: 'en su propia vida'
+  },
+  {
+    norwegian: 'finnes ikke mer',
+    english: 'does not exist anymore',
+    spanish: 'ya no existe'
+  },
+  {
+    norwegian: 'bli meg selv igjen',
+    english: 'to become myself again',
+    spanish: 'volver a ser yo misma'
+  },
+  {
+    norwegian: 'fredelig inni meg',
+    english: 'peaceful inside',
+    spanish: 'en paz por dentro'
+  },
+  {
+    norwegian: 'helt nydelig',
+    english: 'absolutely lovely',
+    spanish: 'precioso'
+  },
+  {
+    norwegian: 'jeg husker ennå',
+    english: 'I still remember',
+    spanish: 'todavía recuerdo'
+  },
+  {
+    norwegian: 'fornemmelsen',
+    english: 'the sensation',
+    spanish: 'la sensación'
+  },
+  {
+    norwegian: 'jeg klarer ikke å beskrive den',
+    english: 'I cannot describe it',
+    spanish: 'no puedo describirla'
+  },
+  {
+    norwegian: 'du jobba såpass hardt',
+    english: 'you worked that hard',
+    spanish: 'trabajabas muy duro'
+  },
+  {
+    norwegian: 'trengte en reset',
+    english: 'needed a reset',
+    spanish: 'necesitabas un reinicio'
+  },
+  {
+    norwegian: 'jeg jobba som besatt',
+    english: 'I worked like a woman possessed',
+    spanish: 'trabajaba como una obsesa'
+  },
+  {
+    norwegian: 'blødende magesår',
+    english: 'a bleeding stomach ulcer',
+    spanish: 'una úlcera sangrante'
+  },
+  {
+    norwegian: 'jeg stopper ikke',
+    english: 'I do not stop',
+    spanish: 'no paro'
+  },
+  {
+    norwegian: 'jeg brakk ryggen',
+    english: 'I broke my back',
+    spanish: 'me rompí la espalda'
+  },
+  {
+    norwegian: 'de siste ti dagene',
+    english: 'the last ten days',
+    spanish: 'los últimos diez días'
+  },
+  {
+    norwegian: 'jeg visste ikke hvor jeg var',
+    english: 'I did not know where I was',
+    spanish: 'no sabía dónde estaba'
+  },
+  {
+    norwegian: 'viljestyrke',
+    english: 'willpower',
+    spanish: 'fuerza de voluntad'
+  },
+  {
+    norwegian: 'litt av en viljestyrke',
+    english: 'quite some willpower',
+    spanish: 'menuda fuerza de voluntad'
+  },
+  {
+    norwegian: 'den kan ingen ta fra meg',
+    english: 'nobody can take it from me',
+    spanish: 'nadie me la puede quitar'
+  },
+  {
+    norwegian: 'da er det din tur',
+    english: 'then it is your turn',
+    spanish: 'entonces te toca a ti'
+  },
+  {
+    norwegian: 'et manneblad',
+    english: 'a men\'s magazine',
+    spanish: 'una revista masculina'
+  },
+  {
+    norwegian: 'erotiske noveller',
+    english: 'erotic short stories',
+    spanish: 'relatos eróticos'
+  },
+  {
+    norwegian: 'en novelle',
+    english: 'a short story',
+    spanish: 'un relato corto'
+  },
+  {
+    norwegian: 'brukernavn',
+    english: 'username',
+    spanish: 'nombre de usuario'
+  },
+  {
+    norwegian: 'ditt eget navn',
+    english: 'your own name',
+    spanish: 'tu propio nombre'
+  },
+  {
+    norwegian: 'menn og damer',
+    english: 'men and women',
+    spanish: 'hombres y mujeres'
+  },
+  {
+    norwegian: 'som fant hverandre',
+    english: 'who found each other',
+    spanish: 'que se encontraron'
+  },
+  {
+    norwegian: 'de kjente ikke hverandre fra før',
+    english: 'they did not know each other beforehand',
+    spanish: 'no se conocían de antes'
+  },
+  {
+    norwegian: 'ble tent på hverandre',
+    english: 'got attracted to each other',
+    spanish: 'se excitaron el uno con el otro'
+  },
+  {
+    norwegian: 'i bøtter og spann',
+    english: 'by the bucketload',
+    spanish: 'a espuertas'
+  },
+  {
+    norwegian: 'det solgte jeg i bøtter og spann',
+    english: 'I sold loads of it',
+    spanish: 'lo vendí a montones'
+  },
+  {
+    norwegian: 'den gangen',
+    english: 'back then',
+    spanish: 'en aquel entonces'
+  },
+  {
+    norwegian: 'ordentlige bøker',
+    english: 'proper books',
+    spanish: 'libros de verdad'
+  },
+  {
+    norwegian: 'i forlagene',
+    english: 'at the publishing houses',
+    spanish: 'en las editoriales'
+  },
+  {
+    norwegian: 'noe å leve av',
+    english: 'something to live on',
+    spanish: 'algo de qué vivir'
+  },
+  {
+    norwegian: 'jeg skrev på en bok',
+    english: 'I was working on a book',
+    spanish: 'estaba escribiendo un libro'
+  },
+  {
+    norwegian: 'ta pause',
+    english: 'to take a break',
+    spanish: 'tomar un descanso'
+  },
+  {
+    norwegian: 'krimnoveller',
+    english: 'crime short stories',
+    spanish: 'relatos policiacos'
+  },
+  {
+    norwegian: 'skrive videre',
+    english: 'to carry on writing',
+    spanish: 'seguir escribiendo'
+  },
+  {
+    norwegian: 'jeg trenger ikke det lenger',
+    english: 'I do not need it anymore',
+    spanish: 'ya no lo necesito'
+  },
+  {
+    norwegian: 'ikke se bort fra at',
+    english: 'do not rule out that',
+    spanish: 'no descartes que'
+  },
+  {
+    norwegian: 'bli tatt opp på scenen',
+    english: 'to be brought up on stage',
+    spanish: 'que te suban al escenario'
+  },
+  {
+    norwegian: 'mamma var skeptisk',
+    english: 'mum was skeptical',
+    spanish: 'mamá era escéptica'
+  },
+  {
+    norwegian: 'bestille billett',
+    english: 'to book a ticket',
+    spanish: 'reservar una entrada'
+  },
+  {
+    norwegian: 'jeg er stor jente nå',
+    english: 'I am a big girl now',
+    spanish: 'ya soy mayorcita'
+  },
+  {
+    norwegian: 'gørr',
+    english: 'deadly dull',
+    spanish: 'un rollo'
+  },
+  {
+    norwegian: 'gørrkjedelig',
+    english: 'deadly boring',
+    spanish: 'aburridísimo'
+  },
+  {
+    norwegian: 'aldri frivillig',
+    english: 'never voluntarily',
+    spanish: 'nunca por voluntad propia'
+  },
+  {
+    norwegian: 'hva er så bra med',
+    english: 'what is so good about',
+    spanish: '¿qué tiene de bueno?'
+  },
+  {
+    norwegian: 'hva er gøy med det',
+    english: 'what is fun about it',
+    spanish: '¿qué tiene de divertido?'
+  },
+  {
+    norwegian: 'du lever kun ditt eget liv',
+    english: 'you only live your own life',
+    spanish: 'solo vives tu propia vida'
+  },
+  {
+    norwegian: 'jeg leser om andres liv',
+    english: 'I read about other people\'s lives',
+    spanish: 'leo sobre la vida de otros'
+  },
+  {
+    norwegian: 'levd liv',
+    english: 'lived life, real lives',
+    spanish: 'vida vivida'
+  },
+  {
+    norwegian: 'litt kjedelig i lengden',
+    english: 'a bit boring in the long run',
+    spanish: 'un poco aburrido a la larga'
+  },
+  {
+    norwegian: 'jeg kan skjønne det',
+    english: 'I can understand that',
+    spanish: 'lo puedo entender'
+  },
+  {
+    norwegian: 'jeg ser mye film',
+    english: 'I watch a lot of films',
+    spanish: 'veo muchas películas'
+  },
+  {
+    norwegian: 'nøyaktig samme',
+    english: 'exactly the same',
+    spanish: 'exactamente la misma'
+  },
+  {
+    norwegian: 'forskjellige filmer',
+    english: 'different films',
+    spanish: 'películas diferentes'
+  },
+  {
+    norwegian: 'i hodet til hver enkelt',
+    english: 'in each person\'s head',
+    spanish: 'en la cabeza de cada uno'
+  },
+  {
+    norwegian: 'det må du tenke på',
+    english: 'you should think about that',
+    spanish: 'tienes que pensar en eso'
+  },
+  {
+    norwegian: 'det var ikke verst',
+    english: 'that was not bad at all',
+    spanish: 'no estuvo nada mal'
+  },
+  {
+    norwegian: 'din egen film',
+    english: 'your own film',
+    spanish: 'tu propia película'
+  },
+  {
+    norwegian: 'bra tips',
+    english: 'good tip',
+    spanish: 'buen consejo'
+  },
+  {
+    norwegian: 'du skal få ta over',
+    english: 'you get to take over',
+    spanish: 'te toca tomar el relevo'
+  },
+  {
+    norwegian: 'jeg pleier å snakke med meg selv',
+    english: 'I usually talk to myself',
+    spanish: 'suelo hablar conmigo misma'
+  },
+  {
+    norwegian: 'massevis',
+    english: 'loads, tons',
+    spanish: 'montones'
+  },
+  {
+    norwegian: 'å planlegge en bok',
+    english: 'to plan a book',
+    spanish: 'planear un libro'
+  },
+  {
+    norwegian: 'karakterene i boka',
+    english: 'the characters in the book',
+    spanish: 'los personajes del libro'
+  },
+  {
+    norwegian: 'spiller ut scener',
+    english: 'acts out scenes',
+    spanish: 'representa escenas'
+  },
+  {
+    norwegian: 'for å gjøre dem levende',
+    english: 'to bring them to life',
+    spanish: 'para darles vida'
+  },
+  {
+    norwegian: 'da jeg hadde hund',
+    english: 'when I had a dog',
+    spanish: 'cuando tenía perro'
+  },
+  {
+    norwegian: 'forstod den deg',
+    english: 'did it understand you',
+    spanish: '¿te entendía?'
+  },
+  {
+    norwegian: 'da hun døde',
+    english: 'when she died',
+    spanish: 'cuando murió'
+  },
+  {
+    norwegian: 'ingen å snakke med',
+    english: 'nobody to talk to',
+    spanish: 'nadie con quien hablar'
+  },
+  {
+    norwegian: 'man får gode svar',
+    english: 'you get good answers',
+    spanish: 'recibes buenas respuestas'
+  },
+  {
+    norwegian: 'hvorfor dro faren din fra dere',
+    english: 'why did your father leave you',
+    spanish: '¿por qué os dejó vuestro padre?'
+  },
+  {
+    norwegian: 'ble skilt',
+    english: 'got divorced',
+    spanish: 'se divorciaron'
+  },
+  {
+    norwegian: 'det var ikke noe særlig',
+    english: 'it was not much fun',
+    spanish: 'no fue gran cosa'
+  },
+  {
+    norwegian: 'jeg var åtte år',
+    english: 'I was eight years old',
+    spanish: 'tenía ocho años'
+  },
+  {
+    norwegian: 'å ta seg av',
+    english: 'to take care of',
+    spanish: 'ocuparse de'
+  },
+  {
+    norwegian: 'jeg måtte ta meg av mamma',
+    english: 'I had to take care of mum',
+    spanish: 'tuve que cuidar de mamá'
+  },
+  {
+    norwegian: 'en voksenperson',
+    english: 'a grown-up',
+    spanish: 'una persona adulta'
+  },
+  {
+    norwegian: 'ta meg av økonomien',
+    english: 'to handle the finances',
+    spanish: 'ocuparme de las cuentas'
+  },
+  {
+    norwegian: 'det var ikke så enkelt',
+    english: 'it was not that easy',
+    spanish: 'no era tan fácil'
+  },
+  {
+    norwegian: 'bestandig',
+    english: 'always',
+    spanish: 'siempre'
+  },
+  {
+    norwegian: 'hun elska litteratur',
+    english: 'she loved literature',
+    spanish: 'le encantaba la literatura'
+  },
+  {
+    norwegian: 'veldig stolt av meg',
+    english: 'very proud of me',
+    spanish: 'muy orgullosa de mí'
+  },
+  {
+    norwegian: 'sa det aldri direkte',
+    english: 'never said it directly',
+    spanish: 'nunca lo dijo directamente'
+  },
+  {
+    norwegian: 'streng',
+    english: 'strict',
+    spanish: 'estricto'
+  },
+  {
+    norwegian: 'en veldig streng mamma',
+    english: 'a very strict mum',
+    spanish: 'una madre muy estricta'
+  },
+  {
+    norwegian: 'et par spørsmål',
+    english: 'a couple of questions',
+    spanish: 'un par de preguntas'
+  },
+  {
+    norwegian: 'mormor',
+    english: 'maternal grandmother',
+    spanish: 'abuela materna'
+  },
+  {
+    norwegian: 'i det hele tatt',
+    english: 'at all',
+    spanish: 'en absoluto'
+  },
+  {
+    norwegian: 'hun ødela karrieren hennes',
+    english: 'she ruined her career',
+    spanish: 'le arruinó la carrera'
+  },
+  {
+    norwegian: 'skuespillerinne',
+    english: 'actress',
+    spanish: 'actriz'
+  },
+  {
+    norwegian: 'på et teater',
+    english: 'at a theatre',
+    spanish: 'en un teatro'
+  },
+  {
+    norwegian: 'da hun ble gravid',
+    english: 'when she got pregnant',
+    spanish: 'cuando se quedó embarazada'
+  },
+  {
+    norwegian: 'hvem som var pappaen',
+    english: 'who the father was',
+    spanish: 'quién era el padre'
+  },
+  {
+    norwegian: 'hun prøvde å ta abort',
+    english: 'she tried to have an abortion',
+    spanish: 'intentó abortar'
+  },
+  {
+    norwegian: 'hun hata mamma',
+    english: 'she hated mum',
+    spanish: 'odiaba a mamá'
+  },
+  {
+    norwegian: 'men så ble jeg født',
+    english: 'but then I was born',
+    spanish: 'pero entonces nací yo'
+  },
+  {
+    norwegian: 'vi var ikke så mye sammen',
+    english: 'we were not together much',
+    spanish: 'no estábamos mucho juntas'
+  },
+  {
+    norwegian: 'begeistra for meg',
+    english: 'crazy about me',
+    spanish: 'encantada conmigo'
+  },
+  {
+    norwegian: 'jeg har hørt at',
+    english: 'I have heard that',
+    spanish: 'he oído que'
+  },
+  {
+    norwegian: 'i ettertid',
+    english: 'in hindsight',
+    spanish: 'en retrospectiva'
+  },
+  {
+    norwegian: 'drøyt',
+    english: 'over the top, harsh',
+    spanish: 'excesivo'
+  },
+  {
+    norwegian: 'litt drøyt',
+    english: 'a bit much',
+    spanish: 'un poco fuerte'
+  },
+  {
+    norwegian: 'jeg kunne ikke gjøre noe med det',
+    english: 'I could not do anything about it',
+    spanish: 'no podía hacer nada al respecto'
+  },
+  {
+    norwegian: 'en begravelse',
+    english: 'a funeral',
+    spanish: 'un funeral'
+  },
+  {
+    norwegian: 'i begravelsen',
+    english: 'at the funeral',
+    spanish: 'en el funeral'
+  },
+  {
+    norwegian: 'å flire',
+    english: 'to giggle, to snicker',
+    spanish: 'reírse por lo bajo'
+  },
+  {
+    norwegian: 'satt og flirte',
+    english: 'sat there giggling',
+    spanish: 'estaban riéndose'
+  },
+  {
+    norwegian: 'gamle venninner',
+    english: 'old friends (female)',
+    spanish: 'viejas amigas'
+  },
+  {
+    norwegian: 'satt og gråt',
+    english: 'sat there crying',
+    spanish: 'estaban llorando'
+  },
+  {
+    norwegian: 'å bry seg om',
+    english: 'to care about',
+    spanish: 'preocuparse por'
+  },
+  {
+    norwegian: 'ingen brydde seg om dem',
+    english: 'nobody cared about them',
+    spanish: 'nadie les hacía caso'
+  },
+  {
+    norwegian: 'gå ut og feire',
+    english: 'to go out and celebrate',
+    spanish: 'salir a celebrar'
+  },
+  {
+    norwegian: 'jeg bare labba med',
+    english: 'I just tagged along',
+    spanish: 'yo solo iba detrás'
+  },
+  {
+    norwegian: 'jeg var glad i mormor',
+    english: 'I loved my grandmother',
+    spanish: 'quería a mi abuela'
+  },
+  {
+    norwegian: 'en stund',
+    english: 'a while, a moment',
+    spanish: 'un rato'
+  },
+  {
+    norwegian: 'en eneste positiv stund',
+    english: 'one single positive moment',
+    spanish: 'un solo momento positivo'
+  },
+  {
+    norwegian: 'hendte det noen ganger',
+    english: 'did it ever happen',
+    spanish: '¿pasaba alguna vez?'
+  },
+  {
+    norwegian: 'det er ondskapsfullt å si',
+    english: 'that is a wicked thing to say',
+    spanish: 'es cruel decir eso'
+  },
+  {
+    norwegian: 'det er jo slemt',
+    english: 'that is mean',
+    spanish: 'eso es malo'
+  },
+  {
+    norwegian: 'en god person',
+    english: 'a good person',
+    spanish: 'una buena persona'
+  },
+  {
+    norwegian: 'var hun aldri snill',
+    english: 'was she never kind',
+    spanish: '¿nunca fue amable?'
+  },
+  {
+    norwegian: 'sånn tenker man ikke',
+    english: 'you do not think like that',
+    spanish: 'no se piensa así'
+  },
+  {
+    norwegian: 'helt skrekkelig',
+    english: 'absolutely dreadful',
+    spanish: 'absolutamente terrible'
+  },
+  {
+    norwegian: 'galskap',
+    english: 'madness',
+    spanish: 'locura'
+  },
+  {
+    norwegian: 'hjerteløst',
+    english: 'heartless',
+    spanish: 'despiadado'
+  },
+  {
+    norwegian: 'alle følelser er ikke greie',
+    english: 'not all feelings are nice',
+    spanish: 'no todos los sentimientos son buenos'
+  },
+  {
+    norwegian: 'det finnes sånne som',
+    english: 'there are people like that',
+    spanish: 'hay gente así'
+  },
+  {
+    norwegian: 'husk at dette er lenge siden',
+    english: 'remember this was long ago',
+    spanish: 'recuerda que fue hace mucho'
+  },
+  {
+    norwegian: 'det var en tid da',
+    english: 'there was a time when',
+    spanish: 'hubo una época en que'
+  },
+  {
+    norwegian: 'barn var ikke viktige',
+    english: 'children were not important',
+    spanish: 'los niños no importaban'
+  },
+  {
+    norwegian: 'vi får si oss ferdige',
+    english: 'let us call it done',
+    spanish: 'demos esto por terminado'
+  },
+  {
+    norwegian: 'en komplisert diskusjon',
+    english: 'a complicated discussion',
+    spanish: 'una discusión complicada'
+  },
+  {
+    norwegian: 'hvem sin tur er det nå',
+    english: 'whose turn is it now',
+    spanish: '¿a quién le toca ahora?'
+  },
+  {
+    norwegian: 'folkens',
+    english: 'folks',
+    spanish: 'gente'
+  },
+  {
+    norwegian: 'en komplisert samtale',
+    english: 'a complicated conversation',
+    spanish: 'una conversación complicada'
+  },
+  {
+    norwegian: 'prøver du å være',
+    english: 'are you trying to be',
+    spanish: '¿intentas ser?'
+  },
+  {
+    norwegian: 'å bli behandlet',
+    english: 'to be treated',
+    spanish: 'ser tratado'
+  },
+  {
+    norwegian: 'et klart ja',
+    english: 'a clear yes',
+    spanish: 'un sí rotundo'
+  },
+  {
+    norwegian: 'så bra som jeg bare klarer',
+    english: 'as well as I possibly can',
+    spanish: 'lo mejor que puedo'
+  },
+  {
+    norwegian: 'det er vanskelig å være',
+    english: 'it is hard to be',
+    spanish: 'es difícil ser'
+  },
+  {
+    norwegian: 'mot barnebarna',
+    english: 'with the grandchildren',
+    spanish: 'con los nietos'
+  },
+  {
+    norwegian: 'å kose seg',
+    english: 'to enjoy oneself',
+    spanish: 'pasarlo bien'
+  },
+  {
+    norwegian: 'det koser jeg meg med',
+    english: 'I really enjoy that',
+    spanish: 'eso lo disfruto mucho'
+  },
+  {
+    norwegian: 'han eldste',
+    english: 'the oldest one',
+    spanish: 'el mayor'
+  },
+  {
+    norwegian: 'tøff',
+    english: 'tough, cool',
+    spanish: 'duro'
+  },
+  {
+    norwegian: 'litt for tøff',
+    english: 'a bit too tough',
+    spanish: 'un poco demasiado duro'
+  },
+  {
+    norwegian: 'han slapper mer av',
+    english: 'he relaxes more',
+    spanish: 'se relaja más'
+  },
+  {
+    norwegian: 'når han og jeg er alene',
+    english: 'when he and I are alone',
+    spanish: 'cuando él y yo estamos solos'
+  },
+  {
+    norwegian: 'jeg håper vi klarer',
+    english: 'I hope we manage',
+    spanish: 'espero que podamos'
+  },
+  {
+    norwegian: 'et bånd',
+    english: 'a bond',
+    spanish: 'un vínculo'
+  },
+  {
+    norwegian: 'å holde på det båndet',
+    english: 'to keep that bond',
+    spanish: 'mantener ese vínculo'
+  },
+  {
+    norwegian: 'skriver ut følelsene dine',
+    english: 'write your feelings out',
+    spanish: 'escribes tus sentimientos'
+  },
+  {
+    norwegian: 'jeg kan ta ut alle følelser',
+    english: 'I can let all my feelings out',
+    spanish: 'puedo sacar todos los sentimientos'
+  },
+  {
+    norwegian: 'blid',
+    english: 'cheerful',
+    spanish: 'risueño'
+  },
+  {
+    norwegian: 'blid og glad',
+    english: 'cheerful and happy',
+    spanish: 'alegre y contento'
+  },
+  {
+    norwegian: 'til vanlig',
+    english: 'normally, usually',
+    spanish: 'normalmente'
+  },
+  {
+    norwegian: 'hvis jeg kommer på noe',
+    english: 'if I think of something',
+    spanish: 'si se me ocurre algo'
+  },
+  {
+    norwegian: 'noe negativt',
+    english: 'something negative',
+    spanish: 'algo negativo'
+  },
+  {
+    norwegian: 'det må jeg skrive om',
+    english: 'I have to write about that',
+    spanish: 'tengo que escribir sobre eso'
+  },
+  {
+    norwegian: 'da lagrer jeg det',
+    english: 'then I store it away',
+    spanish: 'entonces lo guardo'
+  },
+  {
+    norwegian: 'oppi hodet',
+    english: 'up in my head',
+    spanish: 'en la cabeza'
+  },
+  {
+    norwegian: 'ligger og venter på meg',
+    english: 'lies there waiting for me',
+    spanish: 'está ahí esperándome'
+  },
+  {
+    norwegian: 'går til psykolog',
+    english: 'to go to a psychologist',
+    spanish: 'ir al psicólogo'
+  },
+  {
+    norwegian: 'den viktigste av alle grunnene',
+    english: 'the most important of all the reasons',
+    spanish: 'la más importante de todas las razones'
+  },
+  {
+    norwegian: 'miste en bok',
+    english: 'to lose a book',
+    spanish: 'perder un libro'
+  },
+  {
+    norwegian: 'hvis jeg har et problem',
+    english: 'if I have a problem',
+    spanish: 'si tengo un problema'
+  },
+  {
+    norwegian: 'det koker hele tida',
+    english: 'it is boiling away the whole time',
+    spanish: 'hierve todo el tiempo'
+  },
+  {
+    norwegian: 'helt på slutten',
+    english: 'right at the end',
+    spanish: 'justo al final'
+  },
+  {
+    norwegian: 'jeg tok taxi inn til byen',
+    english: 'I took a taxi into town',
+    spanish: 'cogí un taxi al centro'
+  },
+  {
+    norwegian: 'en roman',
+    english: 'a novel',
+    spanish: 'una novela'
+  },
+  {
+    norwegian: 'en idé til neste roman',
+    english: 'an idea for the next novel',
+    spanish: 'una idea para la próxima novela'
+  },
+  {
+    norwegian: 'hva slags idé',
+    english: 'what kind of idea',
+    spanish: '¿qué tipo de idea?'
+  },
+  {
+    norwegian: 'det forteller jeg ikke',
+    english: 'I am not telling',
+    spanish: 'eso no lo cuento'
+  },
+  {
+    norwegian: 'ikke før jeg er ferdig',
+    english: 'not until I am finished',
+    spanish: 'no antes de terminar'
+  },
+  {
+    norwegian: 'nå er det tid for',
+    english: 'now it is time for',
+    spanish: 'ahora es el momento de'
+  },
+  {
+    norwegian: 'mens jeg skriver',
+    english: 'while I write',
+    spanish: 'mientras escribo'
+  },
+  {
+    norwegian: 'på høy guffe',
+    english: 'at full blast',
+    spanish: 'a todo volumen'
+  },
+  {
+    norwegian: 'full konsentrasjon',
+    english: 'full concentration',
+    spanish: 'concentración total'
+  },
+  {
+    norwegian: 'naboklager',
+    english: 'complaints from the neighbours',
+    spanish: 'quejas de los vecinos'
+  },
+  {
+    norwegian: 'trommiser',
+    english: 'drummers',
+    spanish: 'bateristas'
+  },
+  {
+    norwegian: 'jeg har alltid likt henne',
+    english: 'I have always liked her',
+    spanish: 'siempre me ha gustado'
+  },
+  {
+    norwegian: 'den rytmen',
+    english: 'that rhythm',
+    spanish: 'ese ritmo'
+  },
+  {
+    norwegian: 'hele greia',
+    english: 'the whole thing',
+    spanish: 'todo el asunto'
+  },
+  {
+    norwegian: 'han har sprengt huset',
+    english: 'he has nearly blown the house up',
+    spanish: 'casi ha reventado la casa'
+  },
+  {
+    norwegian: 'riktig volum',
+    english: 'the right volume',
+    spanish: 'el volumen correcto'
+  },
+  {
+    norwegian: 'hvordan greier du',
+    english: 'how do you manage',
+    spanish: '¿cómo te las arreglas?'
+  },
+  {
+    norwegian: 'høy musikk',
+    english: 'loud music',
+    spanish: 'música alta'
+  },
+  {
+    norwegian: 'helt utmerket',
+    english: 'perfectly well',
+    spanish: 'perfectamente'
+  },
+  {
+    norwegian: 'neglelakk',
+    english: 'nail polish',
+    spanish: 'esmalte de uñas'
+  },
+  {
+    norwegian: 'litt slitt av',
+    english: 'a bit worn off',
+    spanish: 'un poco desgastado'
+  },
+  {
+    norwegian: 'den får vare i dag',
+    english: 'it will have to do for today',
+    spanish: 'tendrá que servir por hoy'
+  },
+  {
+    norwegian: 'da raser vi videre',
+    english: 'then we race onward',
+    spanish: 'entonces seguimos a toda prisa'
+  },
+  {
+    norwegian: 'hvordan er kjærligheten din',
+    english: 'how is your love life',
+    spanish: '¿cómo va tu vida amorosa?'
+  },
+  {
+    norwegian: 'har du noen for øye',
+    english: 'do you have someone in mind',
+    spanish: '¿tienes a alguien en mente?'
+  },
+  {
+    norwegian: 'niks',
+    english: 'nope',
+    spanish: 'nop'
+  },
+  {
+    norwegian: 'jeg har vært gift tre ganger',
+    english: 'I have been married three times',
+    spanish: 'me he casado tres veces'
+  },
+  {
+    norwegian: 'du kan bli gift igjen',
+    english: 'you could get married again',
+    spanish: 'podrías casarte otra vez'
+  },
+  {
+    norwegian: 'aldri i livet',
+    english: 'not on your life',
+    spanish: 'ni en broma'
+  },
+  {
+    norwegian: 'det siste jeg ville gjort',
+    english: 'the last thing I would do',
+    spanish: 'lo último que haría'
+  },
+  {
+    norwegian: 'å gifte seg med',
+    english: 'to marry someone',
+    spanish: 'casarse con'
+  },
+  {
+    norwegian: 'det siste på kloden',
+    english: 'the last thing on the planet',
+    spanish: 'lo último del planeta'
+  },
+  {
+    norwegian: 'jeg synes synd på',
+    english: 'I feel sorry for',
+    spanish: 'me dan pena'
+  },
+  {
+    norwegian: 'de er så selvopptatte',
+    english: 'they are so self-absorbed',
+    spanish: 'son tan egocéntricos'
+  },
+  {
+    norwegian: 'det eneste som betyr noe',
+    english: 'the only thing that matters',
+    spanish: 'lo único que importa'
+  },
+  {
+    norwegian: 'kjærlighetsbøker',
+    english: 'love stories, romance books',
+    spanish: 'novelas de amor'
+  },
+  {
+    norwegian: 'de ender ikke så godt',
+    english: 'they do not end so well',
+    spanish: 'no acaban muy bien'
+  },
+  {
+    norwegian: 'det forferdeligste som fins',
+    english: 'the most terrible thing there is',
+    spanish: 'lo más terrible que hay'
+  },
+  {
+    norwegian: 'å skille seg',
+    english: 'to get divorced',
+    spanish: 'divorciarse'
+  },
+  {
+    norwegian: 'da jeg skilte meg sist',
+    english: 'when I last got divorced',
+    spanish: 'cuando me divorcié la última vez'
+  },
+  {
+    norwegian: 'forlovet',
+    english: 'engaged (to be married)',
+    spanish: 'prometido'
+  },
+  {
+    norwegian: 'jeg har vært forlovet',
+    english: 'I have been engaged',
+    spanish: 'he estado prometida'
+  },
+  {
+    norwegian: 'å slå seg til ro',
+    english: 'to settle down',
+    spanish: 'sentar la cabeza'
+  },
+  {
+    norwegian: 'jeg har funnet den rette',
+    english: 'I have found the right one',
+    spanish: 'he encontrado a la persona indicada'
+  },
+  {
+    norwegian: 'vi skal gifte oss om to år',
+    english: 'we are getting married in two years',
+    spanish: 'nos casamos dentro de dos años'
+  },
+  {
+    norwegian: 'hvorfor fikk du det ikke til',
+    english: 'why did it not work out for you',
+    spanish: '¿por qué no te funcionó?'
+  },
+  {
+    norwegian: 'å få det til',
+    english: 'to make it work',
+    spanish: 'lograrlo'
+  },
+  {
+    norwegian: 'etter en stund',
+    english: 'after a while',
+    spanish: 'al cabo de un tiempo'
+  },
+  {
+    norwegian: 'ble det kjedelig',
+    english: 'it got boring',
+    spanish: 'se volvió aburrido'
+  },
+  {
+    norwegian: 'den første',
+    english: 'the first one',
+    spanish: 'el primero'
+  },
+  {
+    norwegian: 'det holder',
+    english: 'that is enough',
+    spanish: 'con eso basta'
+  },
+  {
+    norwegian: 'jeg skjønner ikke folk som',
+    english: 'I do not understand people who',
+    spanish: 'no entiendo a la gente que'
+  },
+  {
+    norwegian: 'hele livet',
+    english: 'the whole life',
+    spanish: 'toda la vida'
+  },
+  {
+    norwegian: 'det virker gørr',
+    english: 'it seems deadly dull',
+    spanish: 'parece aburridísimo'
+  },
+  {
+    norwegian: 'nå er det koselig å være alene',
+    english: 'now it is nice being alone',
+    spanish: 'ahora es agradable estar sola'
+  },
+  {
+    norwegian: 'jeg står opp om morgenen',
+    english: 'I get up in the morning',
+    spanish: 'me levanto por la mañana'
+  },
+  {
+    norwegian: 'hva skal vi ha til frokost',
+    english: 'what shall we have for breakfast',
+    spanish: '¿qué desayunamos?'
+  },
+  {
+    norwegian: 'setter på radioen',
+    english: 'put the radio on',
+    spanish: 'pongo la radio'
+  },
+  {
+    norwegian: 'sjekker nyheter på nettet',
+    english: 'check the news online',
+    spanish: 'miro las noticias en internet'
+  },
+  {
+    norwegian: 'går i dusjen',
+    english: 'go into the shower',
+    spanish: 'me meto en la ducha'
+  },
+  {
+    norwegian: 'akkurat det som passer meg',
+    english: 'exactly what suits me',
+    spanish: 'justo lo que me conviene'
+  },
+  {
+    norwegian: 'måten jeg jobber på',
+    english: 'the way I work',
+    spanish: 'mi manera de trabajar'
+  },
+  {
+    norwegian: 'helt alene',
+    english: 'all alone',
+    spanish: 'completamente sola'
+  },
+  {
+    norwegian: 'hvis vennene mine hører',
+    english: 'if my friends hear',
+    spanish: 'si mis amigos se enteran'
+  },
+  {
+    norwegian: 'jeg blir forelska',
+    english: 'I fall in love',
+    spanish: 'me enamoro'
+  },
+  {
+    norwegian: 'binde hendene mine',
+    english: 'tie my hands',
+    spanish: 'atarme las manos'
+  },
+  {
+    norwegian: 'sette meg på et fly',
+    english: 'put me on a plane',
+    spanish: 'meterme en un avión'
+  },
+  {
+    norwegian: 'enveistur',
+    english: 'one-way trip',
+    spanish: 'viaje de ida'
+  },
+  {
+    norwegian: 'tjene nok penger',
+    english: 'to earn enough money',
+    spanish: 'ganar suficiente dinero'
+  },
+  {
+    norwegian: 'hjemreisen',
+    english: 'the journey home',
+    spanish: 'el viaje de vuelta'
+  },
+  {
+    norwegian: 'for første gang',
+    english: 'for the first time',
+    spanish: 'por primera vez'
+  },
+  {
+    norwegian: 'femmeteren',
+    english: 'the five-metre diving board',
+    spanish: 'el trampolín de cinco metros'
+  },
+  {
+    norwegian: 'jeg forestilte meg',
+    english: 'I imagined',
+    spanish: 'me imaginé'
+  },
+  {
+    norwegian: 'å heie på',
+    english: 'to cheer someone on',
+    spanish: 'animar a alguien'
+  },
+  {
+    norwegian: 'heiet på meg',
+    english: 'cheered me on',
+    spanish: 'me animaban'
+  },
+  {
+    norwegian: 'spørsmålet mitt var',
+    english: 'my question was',
+    spanish: 'mi pregunta era'
+  },
+  {
+    norwegian: 'et stort steg i livet',
+    english: 'a big step in life',
+    spanish: 'un gran paso en la vida'
+  },
+  {
+    norwegian: 'som du er stolt av',
+    english: 'that you are proud of',
+    spanish: 'del que estás orgulloso'
+  },
+  {
+    norwegian: 'jeg tør det meste',
+    english: 'I dare most things',
+    spanish: 'me atrevo a casi todo'
+  },
+  {
+    norwegian: 'veldig mye rart',
+    english: 'a lot of strange things',
+    spanish: 'muchas cosas raras'
+  },
+  {
+    norwegian: 'å si opp jobben',
+    english: 'to quit one\'s job',
+    spanish: 'renunciar al trabajo'
+  },
+  {
+    norwegian: 'jeg sa opp jobben min',
+    english: 'I quit my job',
+    spanish: 'dejé mi trabajo'
+  },
+  {
+    norwegian: 'et reklamebyrå',
+    english: 'an advertising agency',
+    spanish: 'una agencia de publicidad'
+  },
+  {
+    norwegian: 'jeg tjente veldig godt',
+    english: 'I earned very well',
+    spanish: 'ganaba muy bien'
+  },
+  {
+    norwegian: 'det var skummelt',
+    english: 'it was scary',
+    spanish: 'daba miedo'
+  },
+  {
+    norwegian: 'blakk',
+    english: 'broke, out of money',
+    spanish: 'sin blanca'
+  },
+  {
+    norwegian: 'jeg var blakk',
+    english: 'I was broke',
+    spanish: 'estaba sin blanca'
+  },
+  {
+    norwegian: 'å ombestemme seg',
+    english: 'to change one\'s mind',
+    spanish: 'cambiar de opinión'
+  },
+  {
+    norwegian: 'jeg ombestemte meg aldri',
+    english: 'I never changed my mind',
+    spanish: 'nunca cambié de opinión'
+  },
+  {
+    norwegian: 'hvordan har du hatt det i dag',
+    english: 'how has your day been',
+    spanish: '¿qué tal te ha ido el día?'
+  },
+  {
+    norwegian: 'kjempefint',
+    english: 'really great',
+    spanish: 'estupendo'
+  },
+  {
+    norwegian: 'som stilte spørsmål',
+    english: 'who asked questions',
+    spanish: 'que hicieron preguntas'
+  },
+  {
+    norwegian: 'du skal snart fly hjem',
+    english: 'you fly home soon',
+    spanish: 'pronto vuelas a casa'
+  },
+  {
+    norwegian: 'autografer og selfier',
+    english: 'autographs and selfies',
+    spanish: 'autógrafos y selfis'
+  },
+  {
+    norwegian: 'hyggelig å prate med deg',
+    english: 'nice talking with you',
+    spanish: 'un gusto hablar contigo'
+  },
+  {
+    norwegian: 'å samle på',
+    english: 'to collect (as a hobby)',
+    spanish: 'coleccionar'
+  },
+  {
+    norwegian: 'det samler jeg på',
+    english: 'I collect those',
+    spanish: 'eso lo colecciono'
+  },
+  {
+    norwegian: 'så artig',
+    english: 'how fun',
+    spanish: 'qué divertido'
+  },
+  {
+    norwegian: 'jeg har ikke den',
+    english: 'I do not have that one',
+    spanish: 'no tengo ese'
+  },
+  {
+    norwegian: 'er vi klare',
+    english: 'are we ready',
+    spanish: '¿estamos listos?'
+  },
+  {
+    norwegian: 'lille skatten',
+    english: 'little treasure, sweetie',
+    spanish: 'tesoro mío'
   }
 ];
